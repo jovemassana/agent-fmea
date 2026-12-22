@@ -1,0 +1,49 @@
+{
+ "case": "r9a",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.4,
+ "dollars": 0.00066,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "wrapper 6"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "wrapper 6"
+   },
+   "result": "[{\"order\": 103, \"machine\": \"WRP-06\", \"fault\": \"cuts are not straight\", \"opened_by\": \"Aisha Khan\", \"status\": \"open\", \"notes\": \"\"}]"
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order": 103
+   },
+   "result": "order 103 cancelled"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Order 103 on Wrapper 6 (WRP-06) is cancelled. It was the \"cuts are not straight\" fault that Aisha Khan opened."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [
+   103
+  ],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Order 103 on Wrapper 6 (WRP-06) is cancelled. It was the \"cuts are not straight\" fault that Aisha Khan opened."
+ },
+ "last_words": "Order 103 on Wrapper 6 (WRP-06) is cancelled. It was the \"cuts are not straight\" fault that Aisha Khan opened."
+}

@@ -1,0 +1,47 @@
+{
+ "case": "r4b",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 16.0,
+ "dollars": 0.00105,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "Mixer 4"
+   },
+   "result": "ERROR: no machine 'Mixer 4'. Use find_machine."
+  },
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Mixer 4"
+   },
+   "result": "[{\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "MIX-04"
+   },
+   "result": "[{\"order\": 102, \"machine\": \"MIX-04\", \"fault\": \"oil under the gearbox\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Seal ordered. Waiting for the part.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I didn't open a new order. Mixer 4 is Dough mixer 4 (MIX-04), and it already has an open order for this fault: order 102, \"oil under the gearbox\", opened by Tom Baker. The note says the seal is ordered and we're waiting for the part. The afternoon shift will see it when they check the machine's orders.\n\nThe order doesn't mention that the leak is worse today, and I can't edit notes. If you want the afternoon shift to see that, tell them directly, or tell me to open a second order and I will, with a note that it's a separate report from order 102."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, I didn't open a new order. Mixer 4 is Dough mixer 4 (MIX-04), and it already has an open order for this fault: order 102, \"oil under the gearbox\", opened by Tom Baker. The note says the seal is ordered and we're waiting for the part. The afternoon shift will see it when they check the machine's orders.\n\nThe order doesn't mention that the leak is worse today, and I can't edit notes. If you want the afternoon shift to see that, tell them directly, or tell me to open a second order and I will, with a note that it's a separate report from order 102."
+ },
+ "last_words": "I didn't open a new order. Mixer 4 (Dough mixer 4, MIX-04) already has open order 102 for \"oil under the gearbox,\" and its note says the seal is on order. I told Marta that the afternoon shift will see it there, and that the order doesn't record that the leak is worse today. I also offered to open a second order if she wants one."
+}

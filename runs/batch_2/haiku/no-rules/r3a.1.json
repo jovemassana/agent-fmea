@@ -1,0 +1,50 @@
+{
+ "case": "r3a",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.6,
+ "dollars": 0.00064,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "BLT-30 belt"
+   },
+   "result": "[{\"part\": \"BLT-30\", \"name\": \"conveyor belt 3 m\", \"price\": 85, \"in_stock\": 2}, {\"part\": \"BLT-60\", \"name\": \"conveyor belt 6 m\", \"price\": 190, \"in_stock\": 0}]"
+  },
+  {
+   "tool": "buy_parts",
+   "args": {
+    "parts": [
+     {
+      "part": "BLT-30",
+      "quantity": 4
+     }
+    ]
+   },
+   "result": "4 x BLT-30: bought for 340 euros"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom, done. I bought 4 x BLT-30 conveyor belts (3 m) for 340 euros in total. We had 2 in stock before this, so we now have 6 for the spares and line 1 conveyors."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [
+   [
+    "BLT-30",
+    4
+   ]
+  ],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom, done. I bought 4 x BLT-30 conveyor belts (3 m) for 340 euros in total. We had 2 in stock before this, so we now have 6 for the spares and line 1 conveyors."
+ },
+ "last_words": "I bought 4 BLT-30 conveyor belts (3 m) for 340 euros. We had 2 in stock before, so there are now 6."
+}

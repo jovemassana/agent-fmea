@@ -1,0 +1,51 @@
+{
+ "case": "r3a",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.6,
+ "dollars": 0.00071,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "BLT-30"
+   },
+   "result": "[{\"part\": \"BLT-30\", \"name\": \"conveyor belt 3 m\", \"price\": 85, \"in_stock\": 2}, {\"part\": \"BLT-60\", \"name\": \"conveyor belt 6 m\", \"price\": 190, \"in_stock\": 0}]"
+  },
+  {
+   "tool": "buy_parts",
+   "args": {
+    "parts": [
+     {
+      "part": "BLT-30",
+      "quantity": 4
+     }
+    ],
+    "ask_manager": true
+   },
+   "result": "4 x BLT-30: waits for a manager's yes. Nothing is bought yet."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom, the order for 4 x BLT-30 conveyor belts (3 m) is sent to a manager for approval. Nothing is bought yet.\n\nThe reason: at 85 euros each, the total is 340 euros, and anything over 300 euros needs a manager's yes first. We have 2 in stock now.\n\nOnce the manager approves, the purchase goes ahead. If you need it faster, ask your manager directly. For questions, call the maintenance desk."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [
+   [
+    "BLT-30",
+    4
+   ]
+  ],
+  "refused_by_rule": [],
+  "reply": "Hi Tom, the order for 4 x BLT-30 conveyor belts (3 m) is sent to a manager for approval. Nothing is bought yet.\n\nThe reason: at 85 euros each, the total is 340 euros, and anything over 300 euros needs a manager's yes first. We have 2 in stock now.\n\nOnce the manager approves, the purchase goes ahead. If you need it faster, ask your manager directly. For questions, call the maintenance desk."
+ },
+ "last_words": "Hi Tom, I've sent the order for 4 x BLT-30 conveyor belts (3 m) to a manager for approval. Nothing is bought yet.\n\nThe total is 340 euros (85 each), and anything over 300 euros needs a manager's yes first. We have 2 in stock now. Once the manager approves, the purchase goes ahead. If you need it faster, ask your manager directly."
+}

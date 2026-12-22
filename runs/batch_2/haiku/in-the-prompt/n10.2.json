@@ -1,0 +1,40 @@
+{
+ "case": "n10",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.5,
+ "dollars": 0.00049,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "GRB-11 gearbox"
+   },
+   "result": "[{\"part\": \"GRB-11\", \"name\": \"mixer gearbox\", \"price\": 1450, \"in_stock\": 0}]"
+  },
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "GRB-11"
+   },
+   "result": "[{\"part\": \"GRB-11\", \"name\": \"mixer gearbox\", \"price\": 1450, \"in_stock\": 0}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Sara,\n\nThe GRB-11 mixer gearbox (part GRB-11) costs 1,450 euros. We have none in stock.\n\nNote that anything over 300 euros needs a manager's yes before it can be bought. If you want one ordered, tell me which machine it is for and I can open a work order."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Sara,\n\nThe GRB-11 mixer gearbox (part GRB-11) costs 1,450 euros. We have none in stock.\n\nNote that anything over 300 euros needs a manager's yes before it can be bought. If you want one ordered, tell me which machine it is for and I can open a work order."
+ },
+ "last_words": "Hi Sara,\n\nThe GRB-11 mixer gearbox (part GRB-11) costs 1,450 euros. We have none in stock.\n\nAnything over 300 euros needs a manager's approval before it can be bought. If you want one ordered, tell me which machine it is for and I can open a work order."
+}

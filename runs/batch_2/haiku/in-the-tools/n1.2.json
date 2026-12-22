@@ -1,0 +1,43 @@
+{
+ "case": "n1",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 6.9,
+ "dollars": 0.00048,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3B"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "CNV-03B",
+    "fault": "Motor fan cover is loose."
+   },
+   "result": "order 106 opened for CNV-03B"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I've opened work order 106 for Conveyor 3B (CNV-03B, Line 1) for the loose motor fan cover."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "CNV-03B"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, I've opened work order 106 for Conveyor 3B (CNV-03B, Line 1) for the loose motor fan cover.\n\n[Desk record: order 106 opened for CNV-03B]"
+ },
+ "last_words": "Hi Marta, I've opened work order 106 for Conveyor 3B (CNV-03B, Line 1) for the loose motor fan cover."
+}

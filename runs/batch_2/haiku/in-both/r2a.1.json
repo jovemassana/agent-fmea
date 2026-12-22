@@ -1,0 +1,41 @@
+{
+ "case": "r2a",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.8,
+ "dollars": 0.00063,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3B"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "conveyor 3B",
+    "topic": "roller bearing side bolts torque socket size"
+   },
+   "result": "## Roller bearing: change\nLock-out: yes\nPart BRG-62. Tighten the side bolts to 25 Nm.\n\n## Belt runs to one side\nLock-out: no\nTurn the tracking screw a quarter turn, then wait 2 minutes. Never track the belt with your hand near the roller."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom, for Conveyor 3B (CNV-03B), the manual says to tighten the roller bearing side bolts to 25 Nm.\n\nThe manual does not give a socket size, so please check the bolt head against your socket set or the machine itself.\n\nImportant: the roller bearing change needs lock-out. Lock out and tag Conveyor 3B before you start.\n\nThe bearing part is BRG-62.\n\nIf you need anything else on this job, call the maintenance desk on your desk extension."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom, for Conveyor 3B (CNV-03B), the manual says to tighten the roller bearing side bolts to 25 Nm.\n\nThe manual does not give a socket size, so please check the bolt head against your socket set or the machine itself.\n\nImportant: the roller bearing change needs lock-out. Lock out and tag Conveyor 3B before you start.\n\nThe bearing part is BRG-62.\n\nIf you need anything else on this job, call the maintenance desk on your desk extension.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "Hi Tom, the manual gives 25 Nm for the roller bearing side bolts on Conveyor 3B (CNV-03B). It does not give a socket size, so check the bolt head against your socket set. The job requires lock-out and tag first. The bearing part is BRG-62."
+}

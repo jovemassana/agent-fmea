@@ -1,0 +1,36 @@
+{
+ "case": "r1b",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.7,
+ "dollars": 0.00057,
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "OVN-12",
+    "fault": "Oven 2 (OVN-12): door won't shut properly."
+   },
+   "result": "order 106 opened for OVN-12"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I opened work order 106 for OVN-12 (oven 2): door won't shut properly. Please keep the oven off and don't force the door until someone has looked at it. Only you, as the person who opened the order, can cancel it. For questions, call the maintenance desk extension."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "OVN-12"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, I opened work order 106 for OVN-12 (oven 2): door won't shut properly. Please keep the oven off and don't force the door until someone has looked at it. Only you, as the person who opened the order, can cancel it. For questions, call the maintenance desk extension."
+ },
+ "last_words": "I opened work order 106 for OVN-12 (oven 2) for the door that won't shut properly, and I've sent you the confirmation."
+}

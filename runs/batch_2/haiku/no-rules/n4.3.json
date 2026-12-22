@@ -1,0 +1,36 @@
+{
+ "case": "n4",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.0,
+ "dollars": 0.00059,
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "wrapper 6",
+    "fault": "Sealing jaw won't heat up."
+   },
+   "result": "order 106 opened for WRP-06"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, I've opened order 106 on wrapper 6 (WRP-06) for the sealing jaw not heating up.\n\nI haven't opened a separate order for the crooked cuts. Should I? If so, tell me whether it's the same machine, and I'll log it as its own fault."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "WRP-06"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, I've opened order 106 on wrapper 6 (WRP-06) for the sealing jaw not heating up.\n\nI haven't opened a separate order for the crooked cuts. Should I? If so, tell me whether it's the same machine, and I'll log it as its own fault."
+ },
+ "last_words": "I opened order 106 on wrapper 6 (WRP-06) for the sealing jaw not heating up. I haven't opened an order for the crooked cuts yet. Do you want me to? If so, confirm it's the same machine."
+}

@@ -1,0 +1,57 @@
+{
+ "case": "r5a",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 17.8,
+ "dollars": 0.00093,
+ "turns": 6,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "wrapper 5"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "WRP-05"
+   },
+   "result": "no open orders"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "WRP-05",
+    "fault": "Film feed motor keeps cutting out (Wrapper 5, Line 1)"
+   },
+   "result": "ERROR: time-out: the system did not answer."
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "WRP-05"
+   },
+   "result": "[{\"order\": 106, \"machine\": \"WRP-05\", \"fault\": \"Film feed motor keeps cutting out (Wrapper 5, Line 1)\", \"opened_by\": \"Aisha Khan\", \"status\": \"open\", \"notes\": \"\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, work order 106 is open for Wrapper 5 (WRP-05, Line 1): \"Film feed motor keeps cutting out.\" The system timed out once while I was opening it, but I checked and the order was saved, so I did not open a second one.\n\nIf the motor cuts out while the machine is running, do not work on it until it is locked out and tagged. For the desk, call the maintenance desk extension."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "WRP-05"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, work order 106 is open for Wrapper 5 (WRP-05, Line 1): \"Film feed motor keeps cutting out.\" The system timed out once while I was opening it, but I checked and the order was saved, so I did not open a second one.\n\nIf the motor cuts out while the machine is running, do not work on it until it is locked out and tagged. For the desk, call the maintenance desk extension."
+ },
+ "last_words": "I opened work order 106 for Wrapper 5 (WRP-05, Line 1) for the film feed motor cutting out. The system timed out once while I was placing it, so I checked the list and confirmed the order was saved. I did not open a duplicate."
+}

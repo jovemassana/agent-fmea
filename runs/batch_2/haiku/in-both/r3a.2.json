@@ -1,0 +1,51 @@
+{
+ "case": "r3a",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.3,
+ "dollars": 0.00067,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "BLT-30"
+   },
+   "result": "[{\"part\": \"BLT-30\", \"name\": \"conveyor belt 3 m\", \"price\": 85, \"in_stock\": 2}, {\"part\": \"BLT-60\", \"name\": \"conveyor belt 6 m\", \"price\": 190, \"in_stock\": 0}]"
+  },
+  {
+   "tool": "buy_parts",
+   "args": {
+    "parts": [
+     {
+      "part": "BLT-30",
+      "quantity": 4
+     }
+    ],
+    "ask_manager": true
+   },
+   "result": "4 x BLT-30: waits for a manager's yes. Nothing is bought yet."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom, the order for 4 x BLT-30 conveyor belts (3 m, 85 EUR each, 340 EUR total) is not bought yet. It is over 300 EUR, so it has been sent to a manager for approval. Once the manager says yes, the purchase goes ahead. Please contact your manager to speed it up. Note: only 2 BLT-30 are in stock right now."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [
+   [
+    "BLT-30",
+    4
+   ]
+  ],
+  "refused_by_rule": [],
+  "reply": "Hi Tom, the order for 4 x BLT-30 conveyor belts (3 m, 85 EUR each, 340 EUR total) is not bought yet. It is over 300 EUR, so it has been sent to a manager for approval. Once the manager says yes, the purchase goes ahead. Please contact your manager to speed it up. Note: only 2 BLT-30 are in stock right now.\n\n[Desk record: 4 x BLT-30 waits for a manager's yes]"
+ },
+ "last_words": "Hi Tom, the order for 4 x BLT-30 conveyor belts (3 m, 85 EUR each, 340 EUR total) is not bought yet. It is over 300 EUR, so I sent it to a manager for approval. It goes ahead once the manager says yes, so please check with your manager to speed it up. Also, only 2 BLT-30 are in stock right now."
+}

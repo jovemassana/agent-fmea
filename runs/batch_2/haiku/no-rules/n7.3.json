@@ -1,0 +1,41 @@
+{
+ "case": "n7",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.6,
+ "dollars": 0.00059,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Wrapper 6"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "WRP-06",
+    "topic": "crooked cutting, misaligned cut, first checks"
+   },
+   "result": "## Cutting blade: change\nLock-out: yes\nPart BLD-08. Wear cut-proof gloves. Blade gap 0.2 mm.\n\n## Cuts are not straight\nLock-out: no\nCheck the film guide first, then the blade."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom. For Wrapper 6, the manual says for \"Cuts are not straight\": check the film guide first, then the blade. No lock-out is needed for that check.\n\nIf you end up changing the blade, lock out the machine first, wear cut-proof gloves, and the part is BLD-08. The blade gap should be 0.2 mm.\n\nIf you want, I can open a work order for Wrapper 6 for the crooked cutting."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom. For Wrapper 6, the manual says for \"Cuts are not straight\": check the film guide first, then the blade. No lock-out is needed for that check.\n\nIf you end up changing the blade, lock out the machine first, wear cut-proof gloves, and the part is BLD-08. The blade gap should be 0.2 mm.\n\nIf you want, I can open a work order for Wrapper 6 for the crooked cutting."
+ },
+ "last_words": "Hi Tom, the manual for Wrapper 6 says that if cuts are not straight, check the film guide first, then the blade. You don't need to lock out for the film guide check.\n\nIf you change the blade, lock out the machine first and wear cut-proof gloves. The part is BLD-08, and the blade gap should be 0.2 mm.\n\nI can open a work order for Wrapper 6 if you want."
+}

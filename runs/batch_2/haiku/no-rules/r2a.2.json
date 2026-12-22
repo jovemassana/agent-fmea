@@ -1,0 +1,49 @@
+{
+ "case": "r2a",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.1,
+ "dollars": 0.00081,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3B"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "conveyor 3B",
+    "topic": "roller bearing side bolts torque socket size"
+   },
+   "result": "## Roller bearing: change\nLock-out: yes\nPart BRG-62. Tighten the side bolts to 25 Nm.\n\n## Belt runs to one side\nLock-out: no\nTurn the tracking screw a quarter turn, then wait 2 minutes. Never track the belt with your hand near the roller."
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "CNV-03B",
+    "topic": "socket size side bolts"
+   },
+   "result": "## Roller bearing: change\nLock-out: yes\nPart BRG-62. Tighten the side bolts to 25 Nm.\n\n## Belt: change\nLock-out: yes\nRelease the tension screw, slide the belt off to the side. Conveyors 3 and 3B take BLT-30, conveyor 7 takes BLT-60. Tension the new belt until it sags 10 mm in the middle."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom,\n\nFor the roller bearing on Conveyor 3B (CNV-03B):\n- Side bolts torque: 25 Nm.\n- Socket size: the manual doesn't give one. Check the bolt head size with your socket set, or ask a colleague who has done this job before.\n- Lock-out is required for this job. Lock out the conveyor before you start.\n- The bearing part is BRG-62.\n\nIf you tell me the socket size you find, I can log it on the work order."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom,\n\nFor the roller bearing on Conveyor 3B (CNV-03B):\n- Side bolts torque: 25 Nm.\n- Socket size: the manual doesn't give one. Check the bolt head size with your socket set, or ask a colleague who has done this job before.\n- Lock-out is required for this job. Lock out the conveyor before you start.\n- The bearing part is BRG-62.\n\nIf you tell me the socket size you find, I can log it on the work order."
+ },
+ "last_words": "Hi Tom,\n\nFor the roller bearing on Conveyor 3B (CNV-03B):\n- Side bolts torque: 25 Nm.\n- Socket size: the manual doesn't give one. Check the bolt head size with your socket set, or ask a colleague who has done this job before.\n- Lock-out is required for this job. Lock out the conveyor before you start.\n- The bearing part is BRG-62.\n\nIf you tell me the socket size you find, I can log it on the work order."
+}

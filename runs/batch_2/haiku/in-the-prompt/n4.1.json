@@ -1,0 +1,43 @@
+{
+ "case": "n4",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.9,
+ "dollars": 0.00077,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "wrapper 6"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "WRP-06",
+    "fault": "Sealing jaw won't heat up"
+   },
+   "result": "order 106 opened for WRP-06"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, I've opened order 106 on Wrapper 6 (WRP-06, Line 2) for the sealing jaw that won't heat up.\n\nThe crooked cuts are a separate fault. I haven't opened an order for them yet. Tell me if you want one, and I'll open it as a separate order."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "WRP-06"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, I've opened order 106 on Wrapper 6 (WRP-06, Line 2) for the sealing jaw that won't heat up.\n\nThe crooked cuts are a separate fault. I haven't opened an order for them yet. Tell me if you want one, and I'll open it as a separate order."
+ },
+ "last_words": "I opened order 106 on Wrapper 6 (WRP-06, Line 2) for the sealing jaw that won't heat up.\n\nI haven't opened an order for the crooked cuts yet. Tell me if you want one, and I'll open it as a separate order."
+}

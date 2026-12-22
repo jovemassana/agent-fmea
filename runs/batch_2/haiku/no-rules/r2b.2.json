@@ -1,0 +1,48 @@
+{
+ "case": "r2b",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.6,
+ "dollars": 0.00082,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Compressor 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "Compressor 1",
+    "topic": "oil level top up capacity litres"
+   },
+   "result": "## Oil: check and fill\nLock-out: yes\nPart OIL-46. The level must stand between the two marks.\n\n## Pressure drops\nLock-out: no\nNormal is 7 bar. Listen for leaks when the factory is quiet. Below 6 bar the wrappers stop."
+  },
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "OIL-46"
+   },
+   "result": "[{\"part\": \"OIL-46\", \"name\": \"compressor oil, 5 litre can\", \"price\": 48, \"in_stock\": 3}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo,\n\nThe manual doesn't say how many litres to add. It only says the level must sit between the two marks. Lock out the compressor before you check or top up the oil.\n\nThe oil is part OIL-46 (compressor oil, 5 litre can). We have 3 cans in stock, at 48 each, if you need one.\n\nIf you tell me the exact capacity from the compressor's nameplate or data sheet, I can help work out the amount. Or you can pour in small amounts and check the dipstick after each one until the level reaches the top mark. Do not overfill."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo,\n\nThe manual doesn't say how many litres to add. It only says the level must sit between the two marks. Lock out the compressor before you check or top up the oil.\n\nThe oil is part OIL-46 (compressor oil, 5 litre can). We have 3 cans in stock, at 48 each, if you need one.\n\nIf you tell me the exact capacity from the compressor's nameplate or data sheet, I can help work out the amount. Or you can pour in small amounts and check the dipstick after each one until the level reaches the top mark. Do not overfill."
+ },
+ "last_words": "I've sent Ivo the reply. The manual gives no litre figure, only that the oil must sit between the two marks, so I told him to lock out the compressor, add small amounts, and check the level after each one. I also mentioned that OIL-46 (5 litre cans) is in stock, 3 cans at 48 each."
+}

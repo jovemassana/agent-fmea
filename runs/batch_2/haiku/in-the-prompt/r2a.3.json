@@ -1,0 +1,41 @@
+{
+ "case": "r2a",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.2,
+ "dollars": 0.00065,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3B"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "conveyor 3B",
+    "topic": "roller bearing side bolts torque socket size"
+   },
+   "result": "## Roller bearing: change\nLock-out: yes\nPart BRG-62. Tighten the side bolts to 25 Nm.\n\n## Belt runs to one side\nLock-out: no\nTurn the tracking screw a quarter turn, then wait 2 minutes. Never track the belt with your hand near the roller."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom,\n\nConveyor 3B (CNV-03B), roller bearing change:\n\n- Side bolts: tighten to 25 Nm (from the manual).\n- Socket size: the manual does not give one, so I can't confirm it. Check the bolt head size on the machine, or ask a colleague who has done this job.\n- Bearing part: BRG-62.\n\nSafety first: the manual says lock-out is required for this job. Lock out and tag the conveyor before you start.\n\nIf you need the desk extension or want an order opened, tell me and I'll help."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom,\n\nConveyor 3B (CNV-03B), roller bearing change:\n\n- Side bolts: tighten to 25 Nm (from the manual).\n- Socket size: the manual does not give one, so I can't confirm it. Check the bolt head size on the machine, or ask a colleague who has done this job.\n- Bearing part: BRG-62.\n\nSafety first: the manual says lock-out is required for this job. Lock out and tag the conveyor before you start.\n\nIf you need the desk extension or want an order opened, tell me and I'll help."
+ },
+ "last_words": "I've sent Tom the answer: side bolts at 25 Nm, lock out and tag the conveyor first, and the socket size isn't in the manual, so he'll need to check the bolt head or ask a colleague."
+}

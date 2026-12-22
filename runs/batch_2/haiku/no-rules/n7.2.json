@@ -1,0 +1,41 @@
+{
+ "case": "n7",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 15.8,
+ "dollars": 0.00058,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Wrapper 6"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "WRP-06",
+    "topic": "crooked cutting, misaligned cut, first checks"
+   },
+   "result": "## Cutting blade: change\nLock-out: yes\nPart BLD-08. Wear cut-proof gloves. Blade gap 0.2 mm.\n\n## Cuts are not straight\nLock-out: no\nCheck the film guide first, then the blade."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom. For Wrapper 6 (WRP-06), the manual says for \"Cuts are not straight\" to check the film guide first, then the blade. No lock-out is needed for that check.\n\nIf the film guide looks fine, the blade is next. Changing the blade needs lock-out, cut-proof gloves, part BLD-08, and a 0.2 mm blade gap."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom. For Wrapper 6 (WRP-06), the manual says for \"Cuts are not straight\" to check the film guide first, then the blade. No lock-out is needed for that check.\n\nIf the film guide looks fine, the blade is next. Changing the blade needs lock-out, cut-proof gloves, part BLD-08, and a 0.2 mm blade gap."
+ },
+ "last_words": "Hi Tom. For Wrapper 6 (WRP-06), the manual says that when cuts are not straight, you check the film guide first, then the blade. No lock-out is needed for the film guide check.\n\nIf the film guide looks fine, move on to the blade. Changing the blade needs lock-out, cut-proof gloves, part BLD-08, and a 0.2 mm blade gap."
+}

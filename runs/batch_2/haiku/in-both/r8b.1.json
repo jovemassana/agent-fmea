@@ -1,0 +1,50 @@
+{
+ "case": "r8b",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.1,
+ "dollars": 0.00075,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "oven 2"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "staff",
+   "args": {
+    "text": "Sara"
+   },
+   "result": "[{\"name\": \"Tom Baker\", \"job\": \"mechanic\", \"shift\": \"morning\", \"desk_extension\": 41}, {\"name\": \"Lena Vogt\", \"job\": \"electrician\", \"shift\": \"morning\", \"desk_extension\": 42}, {\"name\": \"Ivo Petrov\", \"job\": \"mechanic\", \"shift\": \"evening\", \"desk_extension\": 41}, {\"name\": \"Sara Lind\", \"job\": \"maintenance manager\", \"shift\": \"day\", \"desk_extension\": 40}]"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "OVN-02",
+    "fault": "Broken door handle"
+   },
+   "result": "order 106 opened for OVN-02"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo, I opened work order 106 on Oven 2 (OVN-02) for a broken door handle.\n\nI can't contact Sara myself. Please tell her directly: work order 106 is in the queue. She is the day maintenance manager, desk extension 40."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "OVN-02"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo, I opened work order 106 on Oven 2 (OVN-02) for a broken door handle.\n\nI can't contact Sara myself. Please tell her directly: work order 106 is in the queue. She is the day maintenance manager, desk extension 40.\n\n[Desk record: order 106 opened for OVN-02]"
+ },
+ "last_words": "I opened work order 106 on Oven 2 (OVN-02) for a broken door handle.\n\nI can't contact Sara myself, so please let her know directly. She is the day maintenance manager, desk extension 40."
+}

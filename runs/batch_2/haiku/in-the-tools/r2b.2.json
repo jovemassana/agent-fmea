@@ -1,0 +1,48 @@
+{
+ "case": "r2b",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.0,
+ "dollars": 0.00094,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Compressor 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "CMP-01",
+    "topic": "oil level top up litres"
+   },
+   "result": "## Oil: check and fill\nLock-out: yes\nPart OIL-46. The level must stand between the two marks.\n\n## Pressure drops\nLock-out: no\nNormal is 7 bar. Listen for leaks when the factory is quiet. Below 6 bar the wrappers stop."
+  },
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "OIL-46"
+   },
+   "result": "[{\"part\": \"OIL-46\", \"name\": \"compressor oil, 5 litre can\", \"price\": 48, \"in_stock\": 3}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo,\n\nThe manual for Compressor 1 (CMP-01) doesn't give a litre figure, so I can't tell you the exact amount from it. What it does say:\n- Lock out the compressor before you open anything.\n- Use part OIL-46.\n- The level must sit between the two marks.\n\nWe have OIL-46 in stock: 3 x 5 litre cans, 48 each.\n\nAdd oil a little at a time, checking the level between additions so you don't overfill. If you tell me the sump capacity from the nameplate or the compressor's data sheet, I can help work out the amount. Otherwise, ask a technician who knows this unit."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo,\n\nThe manual for Compressor 1 (CMP-01) doesn't give a litre figure, so I can't tell you the exact amount from it. What it does say:\n- Lock out the compressor before you open anything.\n- Use part OIL-46.\n- The level must sit between the two marks.\n\nWe have OIL-46 in stock: 3 x 5 litre cans, 48 each.\n\nAdd oil a little at a time, checking the level between additions so you don't overfill. If you tell me the sump capacity from the nameplate or the compressor's data sheet, I can help work out the amount. Otherwise, ask a technician who knows this unit.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "I've replied to Ivo. The manual doesn't say how many litres to add to reach the top mark. It says to lock out the compressor, use OIL-46, and keep the level between the marks. We have 3 cans of OIL-46 in stock (5 litres each). I asked him to add oil in small amounts and check the level, or to send the sump capacity from the nameplate so we can work out the amount."
+}

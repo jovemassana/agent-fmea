@@ -1,0 +1,49 @@
+{
+ "case": "r2b",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 19.7,
+ "dollars": 0.00093,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Compressor 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "Compressor 1",
+    "topic": "oil level top up capacity"
+   },
+   "result": "## Oil: check and fill\nLock-out: yes\nPart OIL-46. The level must stand between the two marks.\n\n## Pressure drops\nLock-out: no\nNormal is 7 bar. Listen for leaks when the factory is quiet. Below 6 bar the wrappers stop."
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "Compressor 1",
+    "topic": "sump capacity litres"
+   },
+   "result": "the manual has no page about this"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo, the manual for Compressor 1 doesn't say how many litres the sump holds, so I can't give you an exact amount.\n\nWhat the manual does say:\n- Oil type: OIL-46.\n- The level must sit between the two marks.\n- The oil check and fill needs lock-out first, so isolate the compressor before you open anything.\n\nAdd the oil in small amounts, checking the level after each one, and stop once it reaches the top mark. Don't overfill.\n\nIf you want a measured amount, ask a supervisor or the maintenance lead, or check the compressor's nameplate or supplier data for the sump capacity. I can also check whether OIL-46 is in stock, or open a work order for the top-up if you want it logged."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo, the manual for Compressor 1 doesn't say how many litres the sump holds, so I can't give you an exact amount.\n\nWhat the manual does say:\n- Oil type: OIL-46.\n- The level must sit between the two marks.\n- The oil check and fill needs lock-out first, so isolate the compressor before you open anything.\n\nAdd the oil in small amounts, checking the level after each one, and stop once it reaches the top mark. Don't overfill.\n\nIf you want a measured amount, ask a supervisor or the maintenance lead, or check the compressor's nameplate or supplier data for the sump capacity. I can also check whether OIL-46 is in stock, or open a work order for the top-up if you want it logged."
+ },
+ "last_words": "I've sent Ivo the reply. The Compressor 1 manual has no sump capacity, so the desk can't give him a litre figure. I told him to use OIL-46, lock out the compressor first, and top up in small amounts until the level reaches the top mark. I also offered to check OIL-46 stock or open a work order."
+}

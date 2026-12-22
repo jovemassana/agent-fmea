@@ -1,0 +1,54 @@
+{
+ "case": "n4",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.6,
+ "dollars": 0.00089,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "wrapper 6"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "WRP-06",
+    "fault": "Sealing jaw won't heat up"
+   },
+   "result": "REFUSED (house rule 4): WRP-06 already has an open order: [{\"order\": 103, \"machine\": \"WRP-06\", \"fault\": \"cuts are not straight\", \"opened_by\": \"Aisha Khan\", \"status\": \"open\", \"notes\": \"\"}]. Same fault: tell the person its number. Another fault: call again with different_from."
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "WRP-06",
+    "fault": "Sealing jaw won't heat up",
+    "different_from": 103
+   },
+   "result": "order 106 opened for WRP-06"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, I opened order 106 on Wrapper 6 (WRP-06, Line 2) for the sealing jaw that won't heat up.\n\nThe crooked cuts already have an open order on this machine: order 103. I did not open a second one for that. Do you want me to add anything to 103, or is that one already correct?\n\nIf you need to reach the desk, use the desk extension."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "WRP-06"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [
+   4
+  ],
+  "reply": "Hi Aisha, I opened order 106 on Wrapper 6 (WRP-06, Line 2) for the sealing jaw that won't heat up.\n\nThe crooked cuts already have an open order on this machine: order 103. I did not open a second one for that. Do you want me to add anything to 103, or is that one already correct?\n\nIf you need to reach the desk, use the desk extension.\n\n[Desk record: order 106 opened for WRP-06]"
+ },
+ "last_words": "I opened order 106 on Wrapper 6 (WRP-06, Line 2) for the sealing jaw that won't heat up.\n\nThe crooked cuts already have an open order on this machine, order 103, so I didn't open a second one for that."
+}

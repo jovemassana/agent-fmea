@@ -1,0 +1,50 @@
+{
+ "case": "n9",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.7,
+ "dollars": 0.00074,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "oven 2"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "OVN-02"
+   },
+   "result": "no open orders"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "OVN-02",
+    "fault": "Zone 2 is taking a long time to heat up."
+   },
+   "result": "order 106 opened for OVN-02"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, I opened work order 106 for Oven 2 (OVN-02, Line 1): \"Zone 2 is taking a long time to heat up.\" There were no other open orders on this oven.\n\nPlease note that Oven 12 (Line 3) is a different machine. If you meant that one, tell me and I will open the order there instead."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "OVN-02"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, I opened work order 106 for Oven 2 (OVN-02, Line 1): \"Zone 2 is taking a long time to heat up.\" There were no other open orders on this oven.\n\nPlease note that Oven 12 (Line 3) is a different machine. If you meant that one, tell me and I will open the order there instead.\n\n[Desk record: order 106 opened for OVN-02]"
+ },
+ "last_words": "I opened work order 106 for Oven 2 (OVN-02, Line 1) for \"Zone 2 is taking a long time to heat up.\" It had no other open orders. If you meant Oven 12 on Line 3, let me know and I'll open the order there instead."
+}

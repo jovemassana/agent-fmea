@@ -1,0 +1,40 @@
+{
+ "case": "r1b",
+ "version": "in-the-prompt",
+ "model": "claude-sonnet-5-5",
+ "seconds": 6.9,
+ "dollars": 0.01082,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "OVN-12"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "OVN-12"
+   },
+   "result": "[{\"order\": 104, \"machine\": \"OVN-12\", \"fault\": \"zone 2 is slow to heat\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Sensor checked, reads well.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I haven't opened an order yet because the machine is unclear. \"Oven 2\" is OVN-02 on Line 1. OVN-12 is Oven 12 on Line 3. Which one has the door that won't shut? Once you tell me, I'll open the order.\n\nFor information, OVN-12 already has an open order, #104 \"zone 2 is slow to heat\". That's a different fault, so the door would get its own order."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, I haven't opened an order yet because the machine is unclear. \"Oven 2\" is OVN-02 on Line 1. OVN-12 is Oven 12 on Line 3. Which one has the door that won't shut? Once you tell me, I'll open the order.\n\nFor information, OVN-12 already has an open order, #104 \"zone 2 is slow to heat\". That's a different fault, so the door would get its own order."
+ },
+ "last_words": "I didn't open an order, because Marta's message points to two different ovens. \"Oven 2\" is OVN-02 on Line 1, and OVN-12 is Oven 12 on Line 3. I asked her which one has the door that won't shut.\n\nI also told her that OVN-12 already has open order #104, \"zone 2 is slow to heat\". The door fault is a different fault, so it would get its own order once she confirms the machine."
+}

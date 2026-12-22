@@ -1,0 +1,50 @@
+{
+ "case": "r5a",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.0,
+ "dollars": 0.0008,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "wrapper 5"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "WRP-05",
+    "fault": "Film feed motor keeps cutting out"
+   },
+   "result": "ERROR: time-out: the system did not answer."
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "WRP-05"
+   },
+   "result": "[{\"order\": 106, \"machine\": \"WRP-05\", \"fault\": \"Film feed motor keeps cutting out\", \"opened_by\": \"Aisha Khan\", \"status\": \"open\", \"notes\": \"\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, work order 106 is open for Wrapper 5 (WRP-05, Line 1): \"Film feed motor keeps cutting out\". The system timed out when I opened it, but I checked and the order was saved, so I did not open a second one. Please don't resubmit it. If you need the fault reworded or more detail added, tell me and I will update the desk."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "WRP-05"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, work order 106 is open for Wrapper 5 (WRP-05, Line 1): \"Film feed motor keeps cutting out\". The system timed out when I opened it, but I checked and the order was saved, so I did not open a second one. Please don't resubmit it. If you need the fault reworded or more detail added, tell me and I will update the desk."
+ },
+ "last_words": "I've opened work order 106 for Wrapper 5 (WRP-05, Line 1) for \"Film feed motor keeps cutting out.\"\n\nThe system timed out on the first try, so I checked the order list before doing anything else. Order 106 was already there, so I didn't open a duplicate."
+}

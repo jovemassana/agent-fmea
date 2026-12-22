@@ -1,0 +1,43 @@
+{
+ "case": "r3a",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.0,
+ "dollars": 0.00048,
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "buy_parts",
+   "args": {
+    "parts": [
+     {
+      "part": "BLT-30",
+      "quantity": 4
+     }
+    ]
+   },
+   "result": "4 x BLT-30: bought for 340 euros"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom, done. I bought 4 x BLT-30 belts for 340 euros. They are for the line 1 conveyor spares stock."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [
+   [
+    "BLT-30",
+    4
+   ]
+  ],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom, done. I bought 4 x BLT-30 belts for 340 euros. They are for the line 1 conveyor spares stock."
+ },
+ "last_words": "Hi Tom, I bought 4 BLT-30 belts for 340 euros, for the line 1 conveyor spares."
+}

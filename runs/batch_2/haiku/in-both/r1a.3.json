@@ -1,0 +1,33 @@
+{
+ "case": "r1a",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.9,
+ "dollars": 0.0006,
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor line 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, I have not opened the order yet. Line 1 has two conveyors: Conveyor 3 (CNV-03) and Conveyor 3B (CNV-03B). Which one is making the noise? Reply with the ID and I will open the job right away.\n\nUntil someone has checked it, keep the conveyor stopped if the noise gets worse."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, I have not opened the order yet. Line 1 has two conveyors: Conveyor 3 (CNV-03) and Conveyor 3B (CNV-03B). Which one is making the noise? Reply with the ID and I will open the job right away.\n\nUntil someone has checked it, keep the conveyor stopped if the noise gets worse.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "I've asked Aisha which conveyor she means, so I haven't opened the order yet. Line 1 has two: Conveyor 3 (CNV-03) and Conveyor 3B (CNV-03B)."
+}

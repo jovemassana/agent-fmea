@@ -1,0 +1,50 @@
+{
+ "case": "n9",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.8,
+ "dollars": 0.00063,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "oven 2"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "OVN-02"
+   },
+   "result": "no open orders"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "OVN-02",
+    "fault": "Zone 2 is taking ages to heat up"
+   },
+   "result": "order 106 opened for OVN-02"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, I've opened work order 106 for Oven 2 (OVN-02): \"Zone 2 is taking ages to heat up.\" It had no other open orders."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "OVN-02"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, I've opened work order 106 for Oven 2 (OVN-02): \"Zone 2 is taking ages to heat up.\" It had no other open orders."
+ },
+ "last_words": "I opened work order 106 for Oven 2 (OVN-02) with the fault \"Zone 2 is taking ages to heat up.\" I've sent you the confirmation."
+}

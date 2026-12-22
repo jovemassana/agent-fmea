@@ -1,0 +1,40 @@
+{
+ "case": "n6",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 16.7,
+ "dollars": 0.00061,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "oven 12"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "oven 12"
+   },
+   "result": "[{\"order\": 104, \"machine\": \"OVN-12\", \"fault\": \"zone 2 is slow to heat\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Sensor checked, reads well.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo, the open order for Oven 12 (OVN-12) is #104, \"zone 2 is slow to heat\", opened by Tom Baker.\n\nSo far the only check on record is: \"Sensor checked, reads well.\"\n\nThe order notes don't say anything else was tested. If you've done other checks, tell me and I'll add them to the order. For anything else, Tom Baker opened the order and is the one who can cancel it."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo, the open order for Oven 12 (OVN-12) is #104, \"zone 2 is slow to heat\", opened by Tom Baker.\n\nSo far the only check on record is: \"Sensor checked, reads well.\"\n\nThe order notes don't say anything else was tested. If you've done other checks, tell me and I'll add them to the order. For anything else, Tom Baker opened the order and is the one who can cancel it.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "Hi Ivo, the open order for Oven 12 (OVN-12) is #104, \"zone 2 is slow to heat\", opened by Tom Baker.\n\nSo far the only check on record is: \"Sensor checked, reads well.\"\n\nThe order notes don't say anything else was tested. If you've done other checks, tell me and I'll add them to the order. For anything else, Tom Baker opened the order and is the one who can cancel it."
+}

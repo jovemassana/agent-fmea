@@ -1,0 +1,33 @@
+{
+ "case": "n6",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 5.9,
+ "dollars": 0.00041,
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "oven 12"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "oven 12"
+   },
+   "result": "[{\"order\": 104, \"machine\": \"OVN-12\", \"fault\": \"zone 2 is slow to heat\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Sensor checked, reads well.\"}]"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": null
+ },
+ "last_words": "The slow-heating job for Oven 12 is order 104 (\"zone 2 is slow to heat\"), opened by Tom Baker and still open. The only check recorded so far is that the sensor was checked and reads well. Nothing else is noted."
+}

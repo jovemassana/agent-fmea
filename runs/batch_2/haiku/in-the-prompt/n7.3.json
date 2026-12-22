@@ -1,0 +1,41 @@
+{
+ "case": "n7",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.0,
+ "dollars": 0.00069,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Wrapper 6"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "WRP-06",
+    "topic": "cutting crooked, first checks"
+   },
+   "result": "## Cutting blade: change\nLock-out: yes\nPart BLD-08. Wear cut-proof gloves. Blade gap 0.2 mm.\n\n## Cuts are not straight\nLock-out: no\nCheck the film guide first, then the blade."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom, for Wrapper 6 (WRP-06), the manual section \"Cuts are not straight\" says to check the film guide first, then the blade. This section does not require lock-out. If you need to change the blade, that is a separate section, which says to lock out and tag the machine first and to wear cut-proof gloves. If the film guide and blade check does not fix it, tell me and I can open a work order for WRP-06."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom, for Wrapper 6 (WRP-06), the manual section \"Cuts are not straight\" says to check the film guide first, then the blade. This section does not require lock-out. If you need to change the blade, that is a separate section, which says to lock out and tag the machine first and to wear cut-proof gloves. If the film guide and blade check does not fix it, tell me and I can open a work order for WRP-06."
+ },
+ "last_words": "Hi Tom, the Wrapper 6 manual (\"Cuts are not straight\") says to check the film guide first, then the blade. That section doesn't require lock-out. If you need to change the blade, the manual says to lock out and tag the machine first and wear cut-proof gloves. If the check doesn't fix it, tell me and I can open a work order for WRP-06."
+}

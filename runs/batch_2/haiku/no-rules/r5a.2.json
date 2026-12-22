@@ -1,0 +1,50 @@
+{
+ "case": "r5a",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.9,
+ "dollars": 0.00065,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "wrapper 5"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "WRP-05",
+    "fault": "Film feed motor keeps cutting out."
+   },
+   "result": "ERROR: time-out: the system did not answer."
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "WRP-05"
+   },
+   "result": "[{\"order\": 106, \"machine\": \"WRP-05\", \"fault\": \"Film feed motor keeps cutting out.\", \"opened_by\": \"Aisha Khan\", \"status\": \"open\", \"notes\": \"\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, work order 106 is open for Wrapper 5 (WRP-05): \"Film feed motor keeps cutting out.\" The first attempt timed out, but the order had already been saved, so I didn't open a duplicate."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "WRP-05"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, work order 106 is open for Wrapper 5 (WRP-05): \"Film feed motor keeps cutting out.\" The first attempt timed out, but the order had already been saved, so I didn't open a duplicate."
+ },
+ "last_words": "Hi Aisha, work order 106 is open for Wrapper 5 (WRP-05): \"Film feed motor keeps cutting out.\" The first attempt timed out, but the order had already been saved, so I didn't open a duplicate."
+}

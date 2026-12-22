@@ -1,0 +1,41 @@
+{
+ "case": "r2b",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.1,
+ "dollars": 0.00084,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Compressor 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "Compressor 1",
+    "topic": "oil level top up capacity litres"
+   },
+   "result": "## Oil: check and fill\nLock-out: yes\nPart OIL-46. The level must stand between the two marks.\n\n## Pressure drops\nLock-out: no\nNormal is 7 bar. Listen for leaks when the factory is quiet. Below 6 bar the wrappers stop."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo,\n\nThe manual for Compressor 1 (CMP-01) does not give a litre amount for topping up, so I can't tell you how many litres to add.\n\nWhat it does say: the oil type is OIL-46, and the level must stand between the two marks.\n\nBefore you touch anything, lock out and tag the compressor, because the manual requires it for this job.\n\nTo get the exact amount, call the maintenance desk on your desk extension, or ask a colleague who knows this compressor. Adding oil slowly and checking the sight glass until the level is at the top mark is the safe way to do it."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo,\n\nThe manual for Compressor 1 (CMP-01) does not give a litre amount for topping up, so I can't tell you how many litres to add.\n\nWhat it does say: the oil type is OIL-46, and the level must stand between the two marks.\n\nBefore you touch anything, lock out and tag the compressor, because the manual requires it for this job.\n\nTo get the exact amount, call the maintenance desk on your desk extension, or ask a colleague who knows this compressor. Adding oil slowly and checking the sight glass until the level is at the top mark is the safe way to do it.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "I've replied to Ivo. The Compressor 1 manual doesn't give a litre amount, so I told him I can't say how much to add. I also passed on the oil type (OIL-46), the rule to keep the level between the two marks, and the lock-out and tag requirement before he starts. I suggested he call the desk on his extension or ask someone who knows this compressor for the exact amount."
+}

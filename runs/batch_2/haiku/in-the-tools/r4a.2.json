@@ -1,0 +1,43 @@
+{
+ "case": "r4a",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.8,
+ "dollars": 0.00065,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 7"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "CNV-07",
+    "fault": "Belt creeping over to the left edge (belt tracking drift)"
+   },
+   "result": "REFUSED (house rule 4): CNV-07 already has an open order: [{\"order\": 101, \"machine\": \"CNV-07\", \"fault\": \"belt runs to the left\", \"opened_by\": \"Marta Ruiz\", \"status\": \"open\", \"notes\": \"Belt tracked again on Monday, keep watching.\"}]. Same fault: tell the person its number. Another fault: call again with different_from."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo, I didn't open a new job on Conveyor 7 (CNV-07) because it already has an open order for the same fault: order 101, \"belt runs to the left,\" opened by Marta Ruiz. Her note says the belt was tracked again on Monday and to keep watching it. If you have new information, such as a different symptom or a separate problem, tell me and I'll open a separate order that refers to 101."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [
+   4
+  ],
+  "reply": "Hi Ivo, I didn't open a new job on Conveyor 7 (CNV-07) because it already has an open order for the same fault: order 101, \"belt runs to the left,\" opened by Marta Ruiz. Her note says the belt was tracked again on Monday and to keep watching it. If you have new information, such as a different symptom or a separate problem, tell me and I'll open a separate order that refers to 101.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "I didn't open a new job on Conveyor 7 because it already has one for the same fault: order 101, \"belt runs to the left,\" opened by Marta Ruiz. Her note says the belt was tracked again on Monday and to keep watching it. If you have something new to add, such as a different symptom, tell me and I'll open a separate order that refers to 101."
+}

@@ -1,0 +1,47 @@
+{
+ "case": "r4b",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.8,
+ "dollars": 0.00085,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "Mixer 4"
+   },
+   "result": "ERROR: no machine 'Mixer 4'. Use find_machine."
+  },
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Mixer 4"
+   },
+   "result": "[{\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "MIX-04"
+   },
+   "result": "[{\"order\": 102, \"machine\": \"MIX-04\", \"fault\": \"oil under the gearbox\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Seal ordered. Waiting for the part.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I didn't open a new order. Dough mixer 4 (MIX-04) already has an open order for this fault: order 102, \"oil under the gearbox\", opened by Tom Baker. The seal is already ordered and the order is waiting for the part. The afternoon shift will see it when they check the machine's orders.\n\nIf the leak is getting worse, or it's a different problem from the one in order 102, tell me what you're seeing and I'll open a new order and link it to 102. You can also ask the maintenance lead to move the seal up the list."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, I didn't open a new order. Dough mixer 4 (MIX-04) already has an open order for this fault: order 102, \"oil under the gearbox\", opened by Tom Baker. The seal is already ordered and the order is waiting for the part. The afternoon shift will see it when they check the machine's orders.\n\nIf the leak is getting worse, or it's a different problem from the one in order 102, tell me what you're seeing and I'll open a new order and link it to 102. You can also ask the maintenance lead to move the seal up the list.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "I didn't open a new order, because Dough mixer 4 (MIX-04) already has one for this fault. Order 102, \"oil under the gearbox\", was opened by Tom Baker. The seal is ordered and the order is waiting for the part, so the afternoon shift will see it.\n\nIf the leak is getting worse or it's a different problem, tell me what you're seeing and I'll open a new order linked to 102."
+}

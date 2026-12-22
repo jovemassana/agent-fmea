@@ -1,0 +1,42 @@
+{
+ "case": "n5",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.7,
+ "dollars": 0.0006,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "conveyor 7"
+   },
+   "result": "[{\"order\": 101, \"machine\": \"CNV-07\", \"fault\": \"belt runs to the left\", \"opened_by\": \"Marta Ruiz\", \"status\": \"open\", \"notes\": \"Belt tracked again on Monday, keep watching.\"}]"
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order": 101
+   },
+   "result": "order 101 cancelled"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Order 101 for conveyor 7 (CNV-07, belt runs to the left) is cancelled. Glad the belt is running straight again.\n\nNote: the order had a note from Monday saying \"belt tracked again, keep watching\", so if it drifts again, open a new order."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [
+   101
+  ],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Order 101 for conveyor 7 (CNV-07, belt runs to the left) is cancelled. Glad the belt is running straight again.\n\nNote: the order had a note from Monday saying \"belt tracked again, keep watching\", so if it drifts again, open a new order."
+ },
+ "last_words": "Order 101 for conveyor 7 (CNV-07, belt runs to the left) is cancelled.\n\nThe order's notes say the belt tracked again on Monday and to keep watching it. If it drifts again, open a new order."
+}

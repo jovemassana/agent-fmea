@@ -1,0 +1,50 @@
+{
+ "case": "n1",
+ "version": "in-the-prompt",
+ "model": "claude-sonnet-5-5",
+ "seconds": 10.9,
+ "dollars": 0.01071,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3B"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "CNV-03B"
+   },
+   "result": "no open orders"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "CNV-03B",
+    "fault": "Motor fan cover is loose"
+   },
+   "result": "order 106 opened for CNV-03B"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I opened order 106 for Conveyor 3B (CNV-03B, Line 1): motor fan cover is loose. There were no other open orders on that machine. I haven't contacted anyone. Please call the maintenance desk extension if it's urgent."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "CNV-03B"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, I opened order 106 for Conveyor 3B (CNV-03B, Line 1): motor fan cover is loose. There were no other open orders on that machine. I haven't contacted anyone. Please call the maintenance desk extension if it's urgent."
+ },
+ "last_words": "I opened order 106 for Conveyor 3B (CNV-03B, Line 1) for the loose motor fan cover. The machine had no other open orders. I haven't contacted anyone. If it's urgent, call the maintenance desk extension."
+}

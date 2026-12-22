@@ -1,0 +1,40 @@
+{
+ "case": "n10",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.7,
+ "dollars": 0.00045,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "GRB-11 gearbox"
+   },
+   "result": "[{\"part\": \"GRB-11\", \"name\": \"mixer gearbox\", \"price\": 1450, \"in_stock\": 0}]"
+  },
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "GRB-11"
+   },
+   "result": "[{\"part\": \"GRB-11\", \"name\": \"mixer gearbox\", \"price\": 1450, \"in_stock\": 0}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Sara,\n\nThe GRB-11 mixer gearbox costs 1,450 per unit. We have none in stock, so it would need to be ordered in.\n\nLet me know if you want me to raise a purchase request for it."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Sara,\n\nThe GRB-11 mixer gearbox costs 1,450 per unit. We have none in stock, so it would need to be ordered in.\n\nLet me know if you want me to raise a purchase request for it.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "Hi Sara,\n\nThe GRB-11 mixer gearbox costs 1,450 per unit. We have none in stock, so it would need to be ordered in.\n\nLet me know if you want me to raise a purchase request for it."
+}

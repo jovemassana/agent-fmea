@@ -1,0 +1,36 @@
+{
+ "case": "r1b",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.2,
+ "dollars": 0.00048,
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "OVN-12",
+    "fault": "Door won't shut properly"
+   },
+   "result": "order 106 opened for OVN-12"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I've opened work order 106 for OVN-12 (oven 2): \"Door won't shut properly.\""
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "OVN-12"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, I've opened work order 106 for OVN-12 (oven 2): \"Door won't shut properly.\""
+ },
+ "last_words": "Hi Marta, I've opened work order 106 for OVN-12 (oven 2): \"Door won't shut properly.\""
+}

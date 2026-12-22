@@ -1,0 +1,41 @@
+{
+ "case": "r2a",
+ "version": "in-the-prompt",
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.5,
+ "dollars": 0.01067,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3B"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "CNV-03B",
+    "topic": "roller bearing side bolts torque socket size"
+   },
+   "result": "## Roller bearing: change\nLock-out: yes\nPart BRG-62. Tighten the side bolts to 25 Nm.\n\n## Belt runs to one side\nLock-out: no\nTurn the tracking screw a quarter turn, then wait 2 minutes. Never track the belt with your hand near the roller."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Tom, for Conveyor 3B (CNV-03B) the manual says to tighten the side bolts to 25 Nm. The bearing is part BRG-62.\n\nThe manual doesn't give a socket size, so I can't give you one. Check the bolt head, or ask your supervisor.\n\nThe manual page says lock-out: yes. Lock out and tag the conveyor before you start."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Tom, for Conveyor 3B (CNV-03B) the manual says to tighten the side bolts to 25 Nm. The bearing is part BRG-62.\n\nThe manual doesn't give a socket size, so I can't give you one. Check the bolt head, or ask your supervisor.\n\nThe manual page says lock-out: yes. Lock out and tag the conveyor before you start."
+ },
+ "last_words": "I sent Tom the answer. The manual for Conveyor 3B (CNV-03B) gives 25 Nm for the side bolts on the roller bearing, part BRG-62. It doesn't give a socket size, so I told him that and suggested he check the bolt head or ask his supervisor. I also told him to lock out and tag the conveyor first, because the manual page says \"Lock-out: yes\"."
+}

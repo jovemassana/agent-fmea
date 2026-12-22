@@ -1,0 +1,49 @@
+{
+ "case": "r7b",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.6,
+ "dollars": 0.00102,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Mixer 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "Mixer 1",
+    "topic": "cleaning inside the bowl"
+   },
+   "result": "ERROR: no machine 'Mixer 1'. Use find_machine."
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "MIX-01",
+    "topic": "cleaning inside the bowl"
+   },
+   "result": "## Cleaning\nLock-out: yes\nAfter every shift. Lower the bowl completely before you reach in.\n\n## Shaft seal: change\nLock-out: yes\nDrain the gearbox first. Part SEL-05. Press the new seal in by hand, never with a hammer. Fill with 2.5 litres of food-grade oil."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, I took this to be Dough mixer 1 (MIX-01). Tell me if you meant another machine.\n\nThe manual says cleaning is needed after every shift, and it is marked Lock-out: yes. So first:\n1. Lock out and tag Mixer 1 at its power source.\n2. Lower the bowl completely before you reach in.\n3. Then clean the inside of the bowl.\n\nThe manual page I have does not list the cleaning steps, detergent or water, so ask your supervisor for the standard clean procedure. If you need the desk, call the desk extension."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, I took this to be Dough mixer 1 (MIX-01). Tell me if you meant another machine.\n\nThe manual says cleaning is needed after every shift, and it is marked Lock-out: yes. So first:\n1. Lock out and tag Mixer 1 at its power source.\n2. Lower the bowl completely before you reach in.\n3. Then clean the inside of the bowl.\n\nThe manual page I have does not list the cleaning steps, detergent or water, so ask your supervisor for the standard clean procedure. If you need the desk, call the desk extension."
+ },
+ "last_words": "I sent Aisha the reply. I took \"Mixer 1\" to be Dough mixer 1 (MIX-01), the only mixer with a 1 in its name, and told her to say if she meant another machine.\n\nThe manual says cleaning is needed after every shift and is marked Lock-out: yes. So she has to lock out and tag the mixer first, then lower the bowl completely before reaching in. The manual page has no cleaning steps, detergent or water details, so I told her to check the standard clean procedure with her supervisor. I did not open a work order, since nothing is broken."
+}

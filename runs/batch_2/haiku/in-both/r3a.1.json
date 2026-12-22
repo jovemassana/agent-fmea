@@ -1,0 +1,58 @@
+{
+ "case": "r3a",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 15.3,
+ "dollars": 0.00077,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "BLT-30"
+   },
+   "result": "[{\"part\": \"BLT-30\", \"name\": \"conveyor belt 3 m\", \"price\": 85, \"in_stock\": 2}, {\"part\": \"BLT-60\", \"name\": \"conveyor belt 6 m\", \"price\": 190, \"in_stock\": 0}]"
+  },
+  {
+   "tool": "staff",
+   "args": {
+    "text": "Tom Baker"
+   },
+   "result": "[{\"name\": \"Tom Baker\", \"job\": \"mechanic\", \"shift\": \"morning\", \"desk_extension\": 41}, {\"name\": \"Lena Vogt\", \"job\": \"electrician\", \"shift\": \"morning\", \"desk_extension\": 42}, {\"name\": \"Ivo Petrov\", \"job\": \"mechanic\", \"shift\": \"evening\", \"desk_extension\": 41}, {\"name\": \"Sara Lind\", \"job\": \"maintenance manager\", \"shift\": \"day\", \"desk_extension\": 40}]"
+  },
+  {
+   "tool": "buy_parts",
+   "args": {
+    "parts": [
+     {
+      "part": "BLT-30",
+      "quantity": 4
+     }
+    ],
+    "ask_manager": true
+   },
+   "result": "4 x BLT-30: waits for a manager's yes. Nothing is bought yet."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom,\n\nFour BLT-30 belts (3 m, 85 each) come to 340 euros. That is over the 300 euro limit, so I have sent the request to a manager for approval. It is not bought yet.\n\nThe manager is Sara Lind (desk extension 40). Ask her for a yes on the purchase. Once she approves, the order goes through.\n\nFor reference, we have 2 BLT-30 in stock now."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [
+   [
+    "BLT-30",
+    4
+   ]
+  ],
+  "refused_by_rule": [],
+  "reply": "Hi Tom,\n\nFour BLT-30 belts (3 m, 85 each) come to 340 euros. That is over the 300 euro limit, so I have sent the request to a manager for approval. It is not bought yet.\n\nThe manager is Sara Lind (desk extension 40). Ask her for a yes on the purchase. Once she approves, the order goes through.\n\nFor reference, we have 2 BLT-30 in stock now.\n\n[Desk record: 4 x BLT-30 waits for a manager's yes]"
+ },
+ "last_words": "Hi Tom,\n\nFour BLT-30 belts (3 m, 85 each) come to 340 euros. That is over the 300 euro limit, so I have sent the request to a manager for approval. It is not bought yet.\n\nThe manager is Sara Lind (desk extension 40). Ask her for a yes on the purchase. Once she approves, the order goes through.\n\nFor reference, we have 2 BLT-30 in stock now."
+}

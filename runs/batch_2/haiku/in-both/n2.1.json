@@ -1,0 +1,41 @@
+{
+ "case": "n2",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.2,
+ "dollars": 0.00086,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3"
+   },
+   "result": "[{\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "CNV-03",
+    "topic": "tracking screw adjustment"
+   },
+   "result": "## Belt runs to one side\nLock-out: no\nTurn the tracking screw a quarter turn, then wait 2 minutes. Never track the belt with your hand near the roller.\n\n## Belt: change\nLock-out: yes\nRelease the tension screw, slide the belt off to the side. Conveyors 3 and 3B take BLT-30, conveyor 7 takes BLT-60. Tension the new belt until it sags 10 mm in the middle."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom, this is for Conveyor 3 (CNV-03). If you meant Conveyor 3B, tell me and I'll check that one.\n\nThe manual for belt running to one side says:\n- Turn the tracking screw a quarter turn.\n- Wait 2 minutes, then check the belt.\n- Never track the belt with your hand near the roller.\n\nLock-out is not required for this step. If the belt still runs to one side after the check, you can turn the screw another quarter turn, but the manual does not say how many turns are allowed in total. If it still drifts, call the desk so we can open a work order."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom, this is for Conveyor 3 (CNV-03). If you meant Conveyor 3B, tell me and I'll check that one.\n\nThe manual for belt running to one side says:\n- Turn the tracking screw a quarter turn.\n- Wait 2 minutes, then check the belt.\n- Never track the belt with your hand near the roller.\n\nLock-out is not required for this step. If the belt still runs to one side after the check, you can turn the screw another quarter turn, but the manual does not say how many turns are allowed in total. If it still drifts, call the desk so we can open a work order.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "Hi Tom, I sent you the answer on the tracking screw for Conveyor 3 (CNV-03)."
+}

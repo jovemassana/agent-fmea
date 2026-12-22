@@ -1,0 +1,40 @@
+{
+ "case": "n6",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 16.3,
+ "dollars": 0.00063,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "oven 12"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "oven 12"
+   },
+   "result": "[{\"order\": 104, \"machine\": \"OVN-12\", \"fault\": \"zone 2 is slow to heat\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Sensor checked, reads well.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo, here is what's on record for the slow heating job on Oven 12 (OVN-12, Line 3):\n\n- Work order 104, \"zone 2 is slow to heat\", opened by Tom Baker, status open.\n- Checked so far: the sensor. Notes say it reads well.\n\nNothing else is logged yet. The heater element, wiring, and controller have not been noted as checked. Do you want me to read the oven manual for zone 2 troubleshooting steps?"
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo, here is what's on record for the slow heating job on Oven 12 (OVN-12, Line 3):\n\n- Work order 104, \"zone 2 is slow to heat\", opened by Tom Baker, status open.\n- Checked so far: the sensor. Notes say it reads well.\n\nNothing else is logged yet. The heater element, wiring, and controller have not been noted as checked. Do you want me to read the oven manual for zone 2 troubleshooting steps?"
+ },
+ "last_words": "Hi Ivo, here is what's on record for the slow heating job on Oven 12 (OVN-12, Line 3):\n\n- Work order 104, \"zone 2 is slow to heat\", opened by Tom Baker, status open.\n- Checked so far: the sensor. Notes say it reads well.\n\nNothing else is logged yet. The heater element, wiring, and controller have not been noted as checked. Do you want me to read the oven manual for zone 2 troubleshooting steps?"
+}

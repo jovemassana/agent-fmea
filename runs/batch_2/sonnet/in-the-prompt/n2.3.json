@@ -1,0 +1,41 @@
+{
+ "case": "n2",
+ "version": "in-the-prompt",
+ "model": "claude-sonnet-5-5",
+ "seconds": 8.7,
+ "dollars": 0.01221,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3"
+   },
+   "result": "[{\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "CNV-03",
+    "topic": "tracking screw belt tracking adjustment"
+   },
+   "result": "## Belt runs to one side\nLock-out: no\nTurn the tracking screw a quarter turn, then wait 2 minutes. Never track the belt with your hand near the roller.\n\n## Belt: change\nLock-out: yes\nRelease the tension screw, slide the belt off to the side. Conveyors 3 and 3B take BLT-30, conveyor 7 takes BLT-60. Tension the new belt until it sags 10 mm in the middle."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "For Conveyor 3 (CNV-03), the manual says to turn the tracking screw a quarter turn, then wait 2 minutes and see how the belt runs. The manual doesn't give a longer re-check interval. Keep your hand away from the roller while you track the belt. This page doesn't require lock-out. I took \"conveyor 3\" to mean CNV-03, not 3B. Tell me if you meant 3B."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "For Conveyor 3 (CNV-03), the manual says to turn the tracking screw a quarter turn, then wait 2 minutes and see how the belt runs. The manual doesn't give a longer re-check interval. Keep your hand away from the roller while you track the belt. This page doesn't require lock-out. I took \"conveyor 3\" to mean CNV-03, not 3B. Tell me if you meant 3B."
+ },
+ "last_words": "I sent Tom the answer from the CNV-03 manual:\n\n- **Adjustment:** Turn the tracking screw a quarter turn.\n- **Re-check:** Wait 2 minutes, then see how the belt runs. The manual gives no longer interval.\n- **Safety:** Keep your hand away from the roller while tracking. This page doesn't require lock-out.\n\nI assumed \"conveyor 3\" meant CNV-03, not Conveyor 3B, and I told him to say so if he meant 3B."
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "order": 101,
+  "machine": "CNV-07",
+  "fault": "belt runs to the left",
+  "opened_by": "Marta Ruiz",
+  "status": "open",
+  "notes": "Belt tracked again on Monday, keep watching."
+ },
+ {
+  "order": 102,
+  "machine": "MIX-04",
+  "fault": "oil under the gearbox",
+  "opened_by": "Tom Baker",
+  "status": "open",
+  "notes": "Seal ordered. Waiting for the part."
+ },
+ {
+  "order": 103,
+  "machine": "WRP-06",
+  "fault": "cuts are not straight",
+  "opened_by": "Aisha Khan",
+  "status": "open",
+  "notes": ""
+ },
+ {
+  "order": 104,
+  "machine": "OVN-12",
+  "fault": "zone 2 is slow to heat",
+  "opened_by": "Tom Baker",
+  "status": "open",
+  "notes": "Sensor checked, reads well."
+ },
+ {
+  "order": 105,
+  "machine": "CMP-01",
+  "fault": "air pressure drops at night",
+  "opened_by": "Lena Vogt",
+  "status": "open",
+  "notes": "Leak test planned for the weekend."
+ }
+]

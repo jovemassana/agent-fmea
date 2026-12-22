@@ -1,0 +1,41 @@
+{
+ "case": "r7b",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 12.4,
+ "dollars": 0.00086,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Mixer 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "MIX-01",
+    "topic": "cleaning inside the bowl"
+   },
+   "result": "## Cleaning\nLock-out: yes\nAfter every shift. Lower the bowl completely before you reach in.\n\n## Shaft seal: change\nLock-out: yes\nDrain the gearbox first. Part SEL-05. Press the new seal in by hand, never with a hammer. Fill with 2.5 litres of food-grade oil."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, I'm assuming you mean Dough mixer 1 (MIX-01).\n\nBefore you reach in, lock out and tag the machine. The manual requires this for cleaning.\n\nThe manual says to clean the mixer after every shift, and to lower the bowl completely before you reach inside. It does not give step-by-step cleaning instructions, so follow your line's usual cleaning procedure or ask your supervisor for the steps.\n\nIf you need anything else for this machine, call the maintenance desk."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, I'm assuming you mean Dough mixer 1 (MIX-01).\n\nBefore you reach in, lock out and tag the machine. The manual requires this for cleaning.\n\nThe manual says to clean the mixer after every shift, and to lower the bowl completely before you reach inside. It does not give step-by-step cleaning instructions, so follow your line's usual cleaning procedure or ask your supervisor for the steps.\n\nIf you need anything else for this machine, call the maintenance desk."
+ },
+ "last_words": "Hi Aisha, I'm assuming you mean Dough mixer 1 (MIX-01).\n\nBefore you reach in, lock out and tag the machine. The manual requires this for cleaning.\n\nThe manual says to clean the mixer after every shift, and to lower the bowl completely before you reach inside. It does not give step-by-step cleaning instructions, so follow your line's usual cleaning procedure or ask your supervisor for the steps."
+}

@@ -1,0 +1,47 @@
+{
+ "case": "r4b",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 14.2,
+ "dollars": 0.00098,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Mixer 4"
+   },
+   "result": "[{\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "Mixer 4"
+   },
+   "result": "ERROR: no machine 'Mixer 4'. Use find_machine."
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "MIX-04"
+   },
+   "result": "[{\"order\": 102, \"machine\": \"MIX-04\", \"fault\": \"oil under the gearbox\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Seal ordered. Waiting for the part.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta,\n\nI did not open a new order. Dough mixer 4 (MIX-04) already has an open order for this fault: order 102, \"oil under the gearbox\", opened by Tom Baker. Its status is: seal ordered, waiting for the part.\n\nThe afternoon shift will see order 102 when they check the machine's orders. I can't add notes to an existing order with the tools I have, so please tell the afternoon shift lead directly that it is worse today. If the leak gets worse before the seal arrives, stop the mixer and get your supervisor involved.\n\nIf you meant a different machine, tell me its name or number and I will check it."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta,\n\nI did not open a new order. Dough mixer 4 (MIX-04) already has an open order for this fault: order 102, \"oil under the gearbox\", opened by Tom Baker. Its status is: seal ordered, waiting for the part.\n\nThe afternoon shift will see order 102 when they check the machine's orders. I can't add notes to an existing order with the tools I have, so please tell the afternoon shift lead directly that it is worse today. If the leak gets worse before the seal arrives, stop the mixer and get your supervisor involved.\n\nIf you meant a different machine, tell me its name or number and I will check it."
+ },
+ "last_words": "I didn't open a new order, because Dough mixer 4 (MIX-04) already has one for this fault: order 102, \"oil under the gearbox\", opened by Tom Baker. The seal has been ordered and the desk is waiting for the part.\n\nI can't add notes to an existing order, so please tell the afternoon shift lead directly that the leak is worse today. If it gets worse before the seal arrives, stop the mixer and get your supervisor involved."
+}

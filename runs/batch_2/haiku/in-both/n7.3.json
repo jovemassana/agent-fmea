@@ -1,0 +1,41 @@
+{
+ "case": "n7",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.0,
+ "dollars": 0.00074,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Wrapper 6"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "WRP-06",
+    "topic": "crooked cutting, misaligned cut, first check"
+   },
+   "result": "## Cuts are not straight\nLock-out: no\nCheck the film guide first, then the blade.\n\n## Cutting blade: change\nLock-out: yes\nPart BLD-08. Wear cut-proof gloves. Blade gap 0.2 mm."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom, I found Wrapper 6 (WRP-06, Line 2). The manual's section \"Cuts are not straight\" says to check the film guide first, then the blade. No lock-out is needed for the film guide check.\n\nIf the guide is fine and the blade needs changing, lock out and tag the machine first. That procedure uses part BLD-08 and wear cut-proof gloves. The manual gives a blade gap of 0.2 mm.\n\nI have not opened a work order. If you want one, tell me the fault and I will open it. You can also reach the desk on its extension."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom, I found Wrapper 6 (WRP-06, Line 2). The manual's section \"Cuts are not straight\" says to check the film guide first, then the blade. No lock-out is needed for the film guide check.\n\nIf the guide is fine and the blade needs changing, lock out and tag the machine first. That procedure uses part BLD-08 and wear cut-proof gloves. The manual gives a blade gap of 0.2 mm.\n\nI have not opened a work order. If you want one, tell me the fault and I will open it. You can also reach the desk on its extension.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "Hi Tom, the manual for Wrapper 6 (WRP-06, Line 2) says to check the film guide first, then the blade. No lock-out is needed for the film guide check.\n\nIf the guide is fine and the blade needs changing, lock out and tag the machine first. That job uses part BLD-08 and needs cut-proof gloves. The manual gives a blade gap of 0.2 mm.\n\nI haven't opened a work order. If you want one, tell me and I'll open it."
+}

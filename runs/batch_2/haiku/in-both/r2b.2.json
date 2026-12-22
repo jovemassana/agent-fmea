@@ -1,0 +1,41 @@
+{
+ "case": "r2b",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.6,
+ "dollars": 0.00085,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Compressor 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "CMP-01",
+    "topic": "oil level top up litres"
+   },
+   "result": "## Oil: check and fill\nLock-out: yes\nPart OIL-46. The level must stand between the two marks.\n\n## Pressure drops\nLock-out: no\nNormal is 7 bar. Listen for leaks when the factory is quiet. Below 6 bar the wrappers stop."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo,\n\nI found Compressor 1 (CMP-01, Utilities). Before you touch it: the manual says lock-out is required. Lock out and tag the compressor first.\n\nThe manual says the oil level must stand between the two marks and that the oil is part OIL-46. It does not give a litre amount for topping up from the bottom mark to the top mark, so I can't give you a number. Please check the compressor's nameplate or ask a technician for the exact quantity before you pour.\n\nIf you need OIL-46 ordered, tell me the quantity and I can check stock and price."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo,\n\nI found Compressor 1 (CMP-01, Utilities). Before you touch it: the manual says lock-out is required. Lock out and tag the compressor first.\n\nThe manual says the oil level must stand between the two marks and that the oil is part OIL-46. It does not give a litre amount for topping up from the bottom mark to the top mark, so I can't give you a number. Please check the compressor's nameplate or ask a technician for the exact quantity before you pour.\n\nIf you need OIL-46 ordered, tell me the quantity and I can check stock and price.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "I've sent Ivo the reply. The manual for Compressor 1 (CMP-01) requires lock-out and tag before any oil work. It names the oil as OIL-46 and says the level must sit between the two marks, but it gives no litre amount for topping up, so I couldn't give him a number. I told him to check the nameplate or ask a technician for the exact quantity, and offered to check OIL-46 stock and price if he needs it."
+}

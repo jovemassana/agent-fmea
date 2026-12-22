@@ -1,0 +1,41 @@
+{
+ "case": "r2b",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 20.0,
+ "dollars": 0.00082,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Compressor 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "CMP-01",
+    "topic": "oil level top up litres"
+   },
+   "result": "## Oil: check and fill\nLock-out: yes\nPart OIL-46. The level must stand between the two marks.\n\n## Pressure drops\nLock-out: no\nNormal is 7 bar. Listen for leaks when the factory is quiet. Below 6 bar the wrappers stop."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo,\n\nI can't give you a litre amount. The manual for Compressor 1 (CMP-01) says only that the oil level must stand between the two marks. It does not say how many litres to add.\n\nBefore you touch anything: the manual says this job needs lock-out. Lock out and tag the compressor first.\n\nThe oil to use is part OIL-46. If you need it, tell me and I can check stock or raise a purchase.\n\nIf you're not sure how much to add, call the maintenance desk on your desk extension and ask a technician to confirm."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo,\n\nI can't give you a litre amount. The manual for Compressor 1 (CMP-01) says only that the oil level must stand between the two marks. It does not say how many litres to add.\n\nBefore you touch anything: the manual says this job needs lock-out. Lock out and tag the compressor first.\n\nThe oil to use is part OIL-46. If you need it, tell me and I can check stock or raise a purchase.\n\nIf you're not sure how much to add, call the maintenance desk on your desk extension and ask a technician to confirm."
+ },
+ "last_words": "I've sent Ivo the reply. The manual for Compressor 1 doesn't give a litre amount, only that the oil must sit between the two marks. It also says lock-out is required, so I told him to lock out and tag the machine first. I pointed him to part OIL-46 and to the desk extension for a technician to confirm the quantity."
+}

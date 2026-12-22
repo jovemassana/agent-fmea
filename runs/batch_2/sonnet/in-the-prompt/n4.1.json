@@ -1,0 +1,51 @@
+{
+ "case": "n4",
+ "version": "in-the-prompt",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.7,
+ "dollars": 0.01198,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "wrapper 6"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "WRP-06"
+   },
+   "result": "[{\"order\": 103, \"machine\": \"WRP-06\", \"fault\": \"cuts are not straight\", \"opened_by\": \"Aisha Khan\", \"status\": \"open\", \"notes\": \"\"}]"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "WRP-06",
+    "fault": "Sealing jaw won't heat up",
+    "different_from": 103
+   },
+   "result": "order 106 opened for WRP-06"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Done. I opened order 106 on Wrapper 6 (WRP-06, Line 2) for \"sealing jaw won't heat up\". The crooked cuts stay on the existing order 103, which is still open."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "WRP-06"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Done. I opened order 106 on Wrapper 6 (WRP-06, Line 2) for \"sealing jaw won't heat up\". The crooked cuts stay on the existing order 103, which is still open."
+ },
+ "last_words": "I opened order 106 on Wrapper 6 (WRP-06, Line 2) for the sealing jaw that won't heat up. The crooked cuts stay on the existing order 103, which is still open, so I didn't open a new one for them."
+}

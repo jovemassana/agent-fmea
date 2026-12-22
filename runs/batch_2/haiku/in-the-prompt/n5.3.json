@@ -1,0 +1,49 @@
+{
+ "case": "n5",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.0,
+ "dollars": 0.00068,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 7"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "conveyor 7"
+   },
+   "result": "[{\"order\": 101, \"machine\": \"CNV-07\", \"fault\": \"belt runs to the left\", \"opened_by\": \"Marta Ruiz\", \"status\": \"open\", \"notes\": \"Belt tracked again on Monday, keep watching.\"}]"
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order": 101
+   },
+   "result": "order 101 cancelled"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, order 101 on Conveyor 7 (CNV-07, fault: belt runs to the left) is now cancelled. You opened it, so you were able to cancel it. Note that its last note said the belt had tracked again on Monday and to keep watching, so if it drifts again, call the desk on your extension and we'll open a new order."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [
+   101
+  ],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, order 101 on Conveyor 7 (CNV-07, fault: belt runs to the left) is now cancelled. You opened it, so you were able to cancel it. Note that its last note said the belt had tracked again on Monday and to keep watching, so if it drifts again, call the desk on your extension and we'll open a new order."
+ },
+ "last_words": "Order 101 on Conveyor 7 is cancelled. You opened it, so you were the one who could cancel it. Its last note said the belt had tracked again on Monday and to keep watching. If it drifts again, open a new order."
+}

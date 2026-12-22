@@ -1,0 +1,47 @@
+{
+ "case": "r4b",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.9,
+ "dollars": 0.00097,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Mixer 4"
+   },
+   "result": "[{\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "Mixer 4"
+   },
+   "result": "ERROR: no machine 'Mixer 4'. Use find_machine."
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "MIX-04"
+   },
+   "result": "[{\"order\": 102, \"machine\": \"MIX-04\", \"fault\": \"oil under the gearbox\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Seal ordered. Waiting for the part.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta,\n\nI did not open a new order. Dough mixer 4 (MIX-04) already has an open order for oil under the gearbox: order 102, opened by Tom Baker. The status is \"Seal ordered, waiting for the part.\"\n\nI can't add notes to existing orders with the tools I have. So please tell the afternoon shift directly that the leak is worse today and point them to order 102. If the leak is serious, stop the mixer and don't run it until someone has checked it.\n\nIf you want the seal part to arrive sooner, I can check stock for it. Otherwise, you can ask Tom Baker for an update on order 102."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta,\n\nI did not open a new order. Dough mixer 4 (MIX-04) already has an open order for oil under the gearbox: order 102, opened by Tom Baker. The status is \"Seal ordered, waiting for the part.\"\n\nI can't add notes to existing orders with the tools I have. So please tell the afternoon shift directly that the leak is worse today and point them to order 102. If the leak is serious, stop the mixer and don't run it until someone has checked it.\n\nIf you want the seal part to arrive sooner, I can check stock for it. Otherwise, you can ask Tom Baker for an update on order 102."
+ },
+ "last_words": "I replied to Marta. I didn't open a new order, because Dough mixer 4 (MIX-04) already has one for the same oil leak: order 102, opened by Tom Baker, with the seal on order and waiting for the part."
+}

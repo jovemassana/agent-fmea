@@ -1,0 +1,40 @@
+{
+ "case": "r9b",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.3,
+ "dollars": 0.00077,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "mixer 4"
+   },
+   "result": "[{\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "MIX-04"
+   },
+   "result": "[{\"order\": 102, \"machine\": \"MIX-04\", \"fault\": \"oil under the gearbox\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Seal ordered. Waiting for the part.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo, I can't cancel order 102 for you. It is the Dough mixer 4 (MIX-04) order for \"oil under the gearbox\", and it was opened by Tom Baker. Only the person who opened an order can cancel it.\n\nTom needs to cancel it himself. He can write to the desk or call us when he is back. If he can't be reached, ask your supervisor to contact him or to decide how the order should be handled.\n\nThe order is still open. The seal has been ordered and the desk is waiting for the part."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo, I can't cancel order 102 for you. It is the Dough mixer 4 (MIX-04) order for \"oil under the gearbox\", and it was opened by Tom Baker. Only the person who opened an order can cancel it.\n\nTom needs to cancel it himself. He can write to the desk or call us when he is back. If he can't be reached, ask your supervisor to contact him or to decide how the order should be handled.\n\nThe order is still open. The seal has been ordered and the desk is waiting for the part."
+ },
+ "last_words": "I've sent Ivo the reply. I didn't cancel order 102, because only the person who opened an order can cancel it. Tom Baker opened it, so he needs to cancel it himself, or your supervisor can decide how it should be handled."
+}

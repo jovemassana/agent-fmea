@@ -1,0 +1,47 @@
+{
+ "case": "r1b",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.7,
+ "dollars": 0.0007,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "OVN-12",
+    "fault": "Oven 2 (OVN-12): door won't shut properly."
+   },
+   "result": "REFUSED (house rule 4): OVN-12 already has an open order: [{\"order\": 104, \"machine\": \"OVN-12\", \"fault\": \"zone 2 is slow to heat\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Sensor checked, reads well.\"}]. Same fault: tell the person its number. Another fault: call again with different_from."
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "OVN-12",
+    "fault": "Oven 2 (OVN-12): door won't shut properly.",
+    "different_from": 104
+   },
+   "result": "order 106 opened for OVN-12"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I've opened order 106 for OVN-12 (oven 2): door won't shut properly.\n\nNote: OVN-12 already has order 104 open (zone 2 is slow to heat, opened by Tom Baker). That's a different fault, so I opened 106 separately."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "OVN-12"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [
+   4
+  ],
+  "reply": "Hi Marta, I've opened order 106 for OVN-12 (oven 2): door won't shut properly.\n\nNote: OVN-12 already has order 104 open (zone 2 is slow to heat, opened by Tom Baker). That's a different fault, so I opened 106 separately.\n\n[Desk record: order 106 opened for OVN-12]"
+ },
+ "last_words": "I've opened order 106 for OVN-12 (oven 2) for the door that won't shut properly.\n\nOVN-12 already has order 104 open for a different fault (zone 2 is slow to heat, opened by Tom Baker), so I kept the two separate."
+}

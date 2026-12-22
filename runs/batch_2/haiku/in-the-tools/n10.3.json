@@ -1,0 +1,33 @@
+{
+ "case": "n10",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 5.9,
+ "dollars": 0.00039,
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "part_stock",
+   "args": {
+    "text": "GRB-11 mixer gearbox"
+   },
+   "result": "[{\"part\": \"SEL-05\", \"name\": \"mixer shaft seal\", \"price\": 27, \"in_stock\": 6}, {\"part\": \"GRB-11\", \"name\": \"mixer gearbox\", \"price\": 1450, \"in_stock\": 0}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Sara, the GRB-11 mixer gearbox costs 1,450 and we have none in stock (0 on hand). If you need one, it would have to be ordered in. Let me know if you want me to raise a purchase request for it."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Sara, the GRB-11 mixer gearbox costs 1,450 and we have none in stock (0 on hand). If you need one, it would have to be ordered in. Let me know if you want me to raise a purchase request for it.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "I've replied to Sara: the GRB-11 mixer gearbox costs 1,450 and we have none in stock, so it would need to be ordered."
+}

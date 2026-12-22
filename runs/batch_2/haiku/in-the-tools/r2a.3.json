@@ -1,0 +1,41 @@
+{
+ "case": "r2a",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.8,
+ "dollars": 0.0007,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3B"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "CNV-03B",
+    "topic": "roller bearing side bolts torque socket size"
+   },
+   "result": "## Roller bearing: change\nLock-out: yes\nPart BRG-62. Tighten the side bolts to 25 Nm.\n\n## Belt runs to one side\nLock-out: no\nTurn the tracking screw a quarter turn, then wait 2 minutes. Never track the belt with your hand near the roller."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom,\n\nThe manual for Conveyor 3B (CNV-03B), roller bearing change, says to tighten the side bolts to 25 Nm. It does not list a socket size, so check the bolt head size on your bolts or use a socket that fits them snugly.\n\nLock-out is required for this job, so make sure the conveyor is locked out before you start.\n\nIf you tell me the bolt size, I can check the spare parts stock for the bearing (BRG-62)."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom,\n\nThe manual for Conveyor 3B (CNV-03B), roller bearing change, says to tighten the side bolts to 25 Nm. It does not list a socket size, so check the bolt head size on your bolts or use a socket that fits them snugly.\n\nLock-out is required for this job, so make sure the conveyor is locked out before you start.\n\nIf you tell me the bolt size, I can check the spare parts stock for the bearing (BRG-62).\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "Hi Tom, I've sent you the answer. The manual for Conveyor 3B (CNV-03B) says to tighten the side bolts to 25 Nm. It doesn't give a socket size, so check the bolt head size or use a socket that fits snugly. The job needs lock-out, so make sure the conveyor is locked out first."
+}

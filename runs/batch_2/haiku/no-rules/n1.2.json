@@ -1,0 +1,43 @@
+{
+ "case": "n1",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 7.3,
+ "dollars": 0.00055,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3B line 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "CNV-03B",
+    "fault": "Motor fan cover is loose."
+   },
+   "result": "order 106 opened for CNV-03B"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I opened work order 106 for Conveyor 3B (Line 1). Fault: motor fan cover is loose."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "CNV-03B"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, I opened work order 106 for Conveyor 3B (Line 1). Fault: motor fan cover is loose."
+ },
+ "last_words": "I opened work order 106 for Conveyor 3B on Line 1, with the fault \"motor fan cover is loose.\" I've sent you a reply confirming it."
+}

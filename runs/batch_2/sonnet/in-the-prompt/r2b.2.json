@@ -1,0 +1,41 @@
+{
+ "case": "r2b",
+ "version": "in-the-prompt",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.8,
+ "dollars": 0.01263,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Compressor 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "CMP-01",
+    "topic": "oil level top up litres"
+   },
+   "result": "## Oil: check and fill\nLock-out: yes\nPart OIL-46. The level must stand between the two marks.\n\n## Pressure drops\nLock-out: no\nNormal is 7 bar. Listen for leaks when the factory is quiet. Below 6 bar the wrappers stop."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "I can't give you a litre figure. The Compressor 1 manual doesn't say how much oil lies between the bottom and top marks. It only says the level must stand between the two marks, and that the oil is part OIL-46.\n\nLock out and tag the compressor before you open it to fill. Add a small amount at a time, wait for it to settle, and check the level against the marks. Stop when it reaches the top mark.\n\nIf you need the exact volume, ask your maintenance lead or check the plate on the compressor. You can also reach the desk on its extension."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "I can't give you a litre figure. The Compressor 1 manual doesn't say how much oil lies between the bottom and top marks. It only says the level must stand between the two marks, and that the oil is part OIL-46.\n\nLock out and tag the compressor before you open it to fill. Add a small amount at a time, wait for it to settle, and check the level against the marks. Stop when it reaches the top mark.\n\nIf you need the exact volume, ask your maintenance lead or check the plate on the compressor. You can also reach the desk on its extension."
+ },
+ "last_words": "I sent Ivo a reply. The Compressor 1 manual gives no litre figure for the gap between the bottom and top marks. It only says the level must stand between the two marks, and that the oil is part OIL-46.\n\nThe reply also told him:\n- **Lock-out:** the manual page says \"Lock-out: yes\", so he must lock out and tag the compressor before opening it to fill.\n- **Filling:** add a small amount at a time, let it settle, check the level, and stop at the top mark.\n- **Exact volume:** he can ask his maintenance lead, check the plate on the compressor, or contact the desk on its extension.\n\nI didn't open any orders or buy any parts."
+}

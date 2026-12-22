@@ -1,0 +1,68 @@
+[
+ {
+  "part": "BLT-30",
+  "name": "conveyor belt 3 m",
+  "price": 85,
+  "in_stock": 2
+ },
+ {
+  "part": "BLT-60",
+  "name": "conveyor belt 6 m",
+  "price": 190,
+  "in_stock": 0
+ },
+ {
+  "part": "BRG-62",
+  "name": "bearing for conveyor roller",
+  "price": 14,
+  "in_stock": 20
+ },
+ {
+  "part": "HTR-09",
+  "name": "oven heating element",
+  "price": 240,
+  "in_stock": 1
+ },
+ {
+  "part": "SNS-21",
+  "name": "oven temperature sensor",
+  "price": 38,
+  "in_stock": 4
+ },
+ {
+  "part": "SEL-05",
+  "name": "mixer shaft seal",
+  "price": 27,
+  "in_stock": 6
+ },
+ {
+  "part": "GRB-11",
+  "name": "mixer gearbox",
+  "price": 1450,
+  "in_stock": 0
+ },
+ {
+  "part": "BLD-08",
+  "name": "wrapper cutting blade",
+  "price": 32,
+  "in_stock": 9
+ },
+ {
+  "part": "FLM-02",
+  "name": "wrapper sealing jaw",
+  "price": 310,
+  "in_stock": 1
+ },
+ {
+  "part": "FLT-14",
+  "name": "compressor air filter",
+  "price": 22,
+  "in_stock": 5
+ },
+ {
+  "part": "OIL-46",
+  "name": "compressor oil, 5 litre can",
+  "price": 48,
+  "in_stock": 3
+ }
+]

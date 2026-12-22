@@ -1,0 +1,40 @@
+{
+ "case": "n6",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.0,
+ "dollars": 0.00055,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "oven 12"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "OVN-12"
+   },
+   "result": "[{\"order\": 104, \"machine\": \"OVN-12\", \"fault\": \"zone 2 is slow to heat\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Sensor checked, reads well.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Ivo, here is what's on record for Oven 12 (OVN-12). There is one open order, #104, \"zone 2 is slow to heat\", opened by Tom Baker. The only check noted so far is that the sensor was checked and reads correctly. Nothing else is logged yet, such as heating elements, contactors or airflow. Tell me if you want me to add a note or open a new order for the other checks."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Ivo, here is what's on record for Oven 12 (OVN-12). There is one open order, #104, \"zone 2 is slow to heat\", opened by Tom Baker. The only check noted so far is that the sensor was checked and reads correctly. Nothing else is logged yet, such as heating elements, contactors or airflow. Tell me if you want me to add a note or open a new order for the other checks.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "Ivo, the only open order on Oven 12 is #104, \"zone 2 is slow to heat\", opened by Tom Baker. The one check on record is that the sensor was checked and reads correctly. Nothing else is logged yet."
+}

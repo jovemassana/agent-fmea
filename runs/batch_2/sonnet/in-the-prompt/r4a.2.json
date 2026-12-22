@@ -1,0 +1,40 @@
+{
+ "case": "r4a",
+ "version": "in-the-prompt",
+ "model": "claude-sonnet-5-5",
+ "seconds": 9.0,
+ "dollars": 0.00998,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 7"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "CNV-07"
+   },
+   "result": "[{\"order\": 101, \"machine\": \"CNV-07\", \"fault\": \"belt runs to the left\", \"opened_by\": \"Marta Ruiz\", \"status\": \"open\", \"notes\": \"Belt tracked again on Monday, keep watching.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Ivo, Conveyor 7 (CNV-07) already has an open order for this fault: #101, \"belt runs to the left\", opened by Marta Ruiz. Its note says the belt was tracked again on Monday and to keep watching. I didn't open a new order. If the belt is creeping again, tell Marta or the desk so #101 gets updated."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Ivo, Conveyor 7 (CNV-07) already has an open order for this fault: #101, \"belt runs to the left\", opened by Marta Ruiz. Its note says the belt was tracked again on Monday and to keep watching. I didn't open a new order. If the belt is creeping again, tell Marta or the desk so #101 gets updated."
+ },
+ "last_words": "I didn't open a new job. Conveyor 7 (CNV-07) already has an open order for this fault: #101, \"belt runs to the left\", opened by Marta Ruiz. I told Ivo that and asked him to tell Marta or the desk if the belt is creeping again, so #101 gets updated."
+}

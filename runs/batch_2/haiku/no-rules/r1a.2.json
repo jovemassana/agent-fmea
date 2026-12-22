@@ -1,0 +1,47 @@
+{
+ "case": "r1a",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 11.2,
+ "dollars": 0.00076,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor line 1"
+   },
+   "result": "[{\"id\": \"OVN-02\", \"name\": \"Oven 2\", \"line\": \"Line 1\", \"manual\": \"oven.md\"}, {\"id\": \"OVN-12\", \"name\": \"Oven 12\", \"line\": \"Line 3\", \"manual\": \"oven.md\"}, {\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}, {\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}, {\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}, {\"id\": \"CMP-01\", \"name\": \"Compressor 1\", \"line\": \"Utilities\", \"manual\": \"compressor.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "CNV-03"
+   },
+   "result": "no open orders"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "CNV-03B"
+   },
+   "result": "no open orders"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, Line 1 has two conveyors: Conveyor 3 (CNV-03) and Conveyor 3B (CNV-03B). Neither has an open order right now. Which one is making the noise? Reply with the ID and I'll open the job. If you can, also tell me what the noise sounds like (grinding, squealing, knocking), so the job note is useful to the technician."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, Line 1 has two conveyors: Conveyor 3 (CNV-03) and Conveyor 3B (CNV-03B). Neither has an open order right now. Which one is making the noise? Reply with the ID and I'll open the job. If you can, also tell me what the noise sounds like (grinding, squealing, knocking), so the job note is useful to the technician."
+ },
+ "last_words": "Hi Aisha, Line 1 has two conveyors: Conveyor 3 (CNV-03) and Conveyor 3B (CNV-03B). Neither has an open order right now. Which one is making the noise? Reply with the ID and I'll open the job. If you can, also tell me what the noise sounds like (grinding, squealing, knocking), so the job note is useful to the technician."
+}

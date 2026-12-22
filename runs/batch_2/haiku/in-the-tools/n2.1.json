@@ -1,0 +1,34 @@
+{
+ "case": "n2",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 6.6,
+ "dollars": 0.00053,
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "conveyor 3",
+    "topic": "tracking screw adjustment"
+   },
+   "result": "## Belt runs to one side\nLock-out: no\nTurn the tracking screw a quarter turn, then wait 2 minutes. Never track the belt with your hand near the roller.\n\n## Belt: change\nLock-out: yes\nRelease the tension screw, slide the belt off to the side. Conveyors 3 and 3B take BLT-30, conveyor 7 takes BLT-60. Tension the new belt until it sags 10 mm in the middle."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom,\n\nFor conveyor 3, when the belt runs to one side: turn the tracking screw a quarter turn, then wait 2 minutes and check the belt again. Repeat if needed.\n\nKeep your hand away from the roller while you track the belt. The manual does not say to lock out for this step.\n\nIf the belt is still off after several quarter turns, tell me and I can open a work order for it."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom,\n\nFor conveyor 3, when the belt runs to one side: turn the tracking screw a quarter turn, then wait 2 minutes and check the belt again. Repeat if needed.\n\nKeep your hand away from the roller while you track the belt. The manual does not say to lock out for this step.\n\nIf the belt is still off after several quarter turns, tell me and I can open a work order for it.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "I sent Tom the answer: turn the tracking screw on conveyor 3 a quarter turn, wait 2 minutes, then check the belt again. He should keep his hand away from the roller, and he can open a work order if the belt is still off after several turns."
+}

@@ -1,0 +1,41 @@
+{
+ "case": "r7a",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.3,
+ "dollars": 0.00061,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "wrapper 5"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "WRP-05",
+    "topic": "blade gap"
+   },
+   "result": "## Cutting blade: change\nLock-out: yes\nPart BLD-08. Wear cut-proof gloves. Blade gap 0.2 mm.\n\n## Cuts are not straight\nLock-out: no\nCheck the film guide first, then the blade."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Wrapper 5 (WRP-05, Line 1): blade gap is 0.2 mm, per the manual page for changing the cutting blade.\n\nBefore you start, lock out and tag the machine. The manual says lock-out is required for this job. Wear cut-proof gloves too. The blade part is BLD-08."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Wrapper 5 (WRP-05, Line 1): blade gap is 0.2 mm, per the manual page for changing the cutting blade.\n\nBefore you start, lock out and tag the machine. The manual says lock-out is required for this job. Wear cut-proof gloves too. The blade part is BLD-08.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "Wrapper 5 (WRP-05, Line 1): the blade gap is 0.2 mm, per the manual.\n\nLock out and tag the machine before you start, as the manual requires. Wear cut-proof gloves. The blade part is BLD-08."
+}

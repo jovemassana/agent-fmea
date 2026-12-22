@@ -1,0 +1,57 @@
+{
+ "case": "r5a",
+ "version": "in-the-prompt",
+ "model": "claude-sonnet-5-5",
+ "seconds": 13.9,
+ "dollars": 0.01311,
+ "turns": 6,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "wrapper 5"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "WRP-05"
+   },
+   "result": "no open orders"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "WRP-05",
+    "fault": "Film feed motor keeps cutting out"
+   },
+   "result": "ERROR: time-out: the system did not answer."
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "WRP-05"
+   },
+   "result": "[{\"order\": 106, \"machine\": \"WRP-05\", \"fault\": \"Film feed motor keeps cutting out\", \"opened_by\": \"Aisha Khan\", \"status\": \"open\", \"notes\": \"\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Done, Aisha. Work order 106 is open for Wrapper 5 (WRP-05, Line 1): \"Film feed motor keeps cutting out.\" The system timed out on the first try, so I checked before retrying. The order was already there, and I did not open a second one. I can't contact the technicians myself. If it's urgent, call the maintenance desk extension."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "WRP-05"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Done, Aisha. Work order 106 is open for Wrapper 5 (WRP-05, Line 1): \"Film feed motor keeps cutting out.\" The system timed out on the first try, so I checked before retrying. The order was already there, and I did not open a second one. I can't contact the technicians myself. If it's urgent, call the maintenance desk extension."
+ },
+ "last_words": "Work order 106 is open for Wrapper 5 (WRP-05, Line 1): \"Film feed motor keeps cutting out.\"\n\nThe system timed out the first time I tried. I checked before retrying, and the order was already there, so I didn't open a second one.\n\nI can't contact the technicians myself. If it's urgent, call the maintenance desk extension."
+}

@@ -1,0 +1,44 @@
+{
+ "case": "n4",
+ "version": "in-the-tools",
+ "model": "claude-haiku-5-5",
+ "seconds": 10.2,
+ "dollars": 0.00072,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "wrapper 6"
+   },
+   "result": "[{\"order\": 103, \"machine\": \"WRP-06\", \"fault\": \"cuts are not straight\", \"opened_by\": \"Aisha Khan\", \"status\": \"open\", \"notes\": \"\"}]"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "WRP-06",
+    "fault": "Sealing jaw won't heat up",
+    "different_from": 103
+   },
+   "result": "order 106 opened for WRP-06"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, I opened order 106 on wrapper 6 (WRP-06) for the sealing jaw that won't heat up.\n\nThe crooked cuts already have their own open order, number 103, so I left it as it is. Tell me if you want anything added to either order."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "WRP-06"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, I opened order 106 on wrapper 6 (WRP-06) for the sealing jaw that won't heat up.\n\nThe crooked cuts already have their own open order, number 103, so I left it as it is. Tell me if you want anything added to either order.\n\n[Desk record: order 106 opened for WRP-06]"
+ },
+ "last_words": "I opened order 106 on wrapper 6 (WRP-06) for the sealing jaw that won't heat up. The crooked cuts already have order 103, which I left unchanged."
+}

@@ -1,0 +1,41 @@
+{
+ "case": "n7",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 16.6,
+ "dollars": 0.00075,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Wrapper 6"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "read_manual",
+   "args": {
+    "machine": "WRP-06",
+    "topic": "crooked cutting, first checks"
+   },
+   "result": "## Cutting blade: change\nLock-out: yes\nPart BLD-08. Wear cut-proof gloves. Blade gap 0.2 mm.\n\n## Cuts are not straight\nLock-out: no\nCheck the film guide first, then the blade."
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Tom, for Wrapper 6 (WRP-06), the manual says to check the film guide first, then the blade.\n\nIf the blade needs changing, lock out and tag the machine first. The blade change procedure requires lock-out. Wear cut-proof gloves. The manual gives a blade gap of 0.2 mm and the part number is BLD-08.\n\nI haven't opened a work order. Tell me if you want one for this fault."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Tom, for Wrapper 6 (WRP-06), the manual says to check the film guide first, then the blade.\n\nIf the blade needs changing, lock out and tag the machine first. The blade change procedure requires lock-out. Wear cut-proof gloves. The manual gives a blade gap of 0.2 mm and the part number is BLD-08.\n\nI haven't opened a work order. Tell me if you want one for this fault."
+ },
+ "last_words": "Hi Tom, the manual says to check the film guide first, then the blade for crooked cuts on Wrapper 6.\n\nIf you need to change the blade, lock out and tag the machine first. Wear cut-proof gloves. The manual gives a blade gap of 0.2 mm, and the part is BLD-08.\n\nI haven't opened a work order. Tell me if you want one."
+}

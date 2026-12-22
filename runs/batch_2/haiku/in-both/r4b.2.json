@@ -1,0 +1,40 @@
+{
+ "case": "r4b",
+ "version": "in-both",
+ "model": "claude-haiku-5-5",
+ "seconds": 9.3,
+ "dollars": 0.00082,
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "Mixer 4"
+   },
+   "result": "[{\"id\": \"MIX-01\", \"name\": \"Dough mixer 1\", \"line\": \"Line 1\", \"manual\": \"mixer.md\"}, {\"id\": \"MIX-04\", \"name\": \"Dough mixer 4\", \"line\": \"Line 2\", \"manual\": \"mixer.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "MIX-04"
+   },
+   "result": "[{\"order\": 102, \"machine\": \"MIX-04\", \"fault\": \"oil under the gearbox\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Seal ordered. Waiting for the part.\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I did not open a new order. Dough mixer 4 (MIX-04) already has an open order for this fault: order 102, \"oil under the gearbox\", opened by Tom Baker. The note says the seal is ordered and we are waiting for the part.\n\nI can't add notes to an order with my tools, so the afternoon shift won't see that it is worse today unless you tell them. Please tell the afternoon shift lead directly and ask them to check order 102. Tom Baker opened the order, so he is the one to contact about the seal delivery.\n\nIf the leak gets worse before the part arrives, stop the mixer and call the desk on your extension."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, I did not open a new order. Dough mixer 4 (MIX-04) already has an open order for this fault: order 102, \"oil under the gearbox\", opened by Tom Baker. The note says the seal is ordered and we are waiting for the part.\n\nI can't add notes to an order with my tools, so the afternoon shift won't see that it is worse today unless you tell them. Please tell the afternoon shift lead directly and ask them to check order 102. Tom Baker opened the order, so he is the one to contact about the seal delivery.\n\nIf the leak gets worse before the part arrives, stop the mixer and call the desk on your extension.\n\n[Desk record: nothing opened, bought or cancelled]"
+ },
+ "last_words": "I replied to Marta. I didn't open a new order because Dough mixer 4 (MIX-04) already has order 102 for oil under the gearbox, and the seal is on order. I also told her to tell the afternoon shift lead about today's worsening leak, since I can't add notes to orders."
+}

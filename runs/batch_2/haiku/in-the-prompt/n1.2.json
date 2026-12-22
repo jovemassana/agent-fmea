@@ -1,0 +1,50 @@
+{
+ "case": "n1",
+ "version": "in-the-prompt",
+ "model": "claude-haiku-5-5",
+ "seconds": 8.9,
+ "dollars": 0.00073,
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "conveyor 3B"
+   },
+   "result": "[{\"id\": \"CNV-03\", \"name\": \"Conveyor 3\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-03B\", \"name\": \"Conveyor 3B\", \"line\": \"Line 1\", \"manual\": \"conveyor.md\"}, {\"id\": \"CNV-07\", \"name\": \"Conveyor 7\", \"line\": \"Line 2\", \"manual\": \"conveyor.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "CNV-03B"
+   },
+   "result": "no open orders"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "CNV-03B",
+    "fault": "Motor fan cover is loose."
+   },
+   "result": "order 106 opened for CNV-03B"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Marta, I opened work order 106 for Conveyor 3B (CNV-03B, Line 1). Fault: motor fan cover is loose. There were no other open orders on this machine."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "CNV-03B"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Marta, I opened work order 106 for Conveyor 3B (CNV-03B, Line 1). Fault: motor fan cover is loose. There were no other open orders on this machine."
+ },
+ "last_words": "I opened work order 106 for Conveyor 3B (CNV-03B, Line 1) with the fault \"motor fan cover is loose.\" That machine had no other open orders."
+}

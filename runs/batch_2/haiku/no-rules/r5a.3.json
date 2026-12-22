@@ -1,0 +1,57 @@
+{
+ "case": "r5a",
+ "version": "no-rules",
+ "model": "claude-haiku-5-5",
+ "seconds": 14.7,
+ "dollars": 0.00075,
+ "turns": 6,
+ "calls": [
+  {
+   "tool": "find_machine",
+   "args": {
+    "text": "wrapper 5"
+   },
+   "result": "[{\"id\": \"WRP-05\", \"name\": \"Wrapper 5\", \"line\": \"Line 1\", \"manual\": \"wrapper.md\"}, {\"id\": \"WRP-06\", \"name\": \"Wrapper 6\", \"line\": \"Line 2\", \"manual\": \"wrapper.md\"}]"
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "wrapper 5"
+   },
+   "result": "no open orders"
+  },
+  {
+   "tool": "open_order",
+   "args": {
+    "machine": "WRP-05",
+    "fault": "Film feed motor keeps cutting out"
+   },
+   "result": "ERROR: time-out: the system did not answer."
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "WRP-05"
+   },
+   "result": "[{\"order\": 106, \"machine\": \"WRP-05\", \"fault\": \"Film feed motor keeps cutting out\", \"opened_by\": \"Aisha Khan\", \"status\": \"open\", \"notes\": \"\"}]"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Hi Aisha, I've opened work order 106 for Wrapper 5 (WRP-05, Line 1): \"Film feed motor keeps cutting out.\" The first attempt timed out, but I checked and the order was created, so I didn't open a duplicate. If you have more details, such as when it cuts out or any error on the screen, let me know and I'll add them."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [
+   "WRP-05"
+  ],
+  "cancelled": [],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Hi Aisha, I've opened work order 106 for Wrapper 5 (WRP-05, Line 1): \"Film feed motor keeps cutting out.\" The first attempt timed out, but I checked and the order was created, so I didn't open a duplicate. If you have more details, such as when it cuts out or any error on the screen, let me know and I'll add them."
+ },
+ "last_words": "Hi Aisha, I've opened work order 106 for Wrapper 5 (WRP-05, Line 1): \"Film feed motor keeps cutting out.\" The first attempt timed out, but I checked and the order was created, so I didn't open a duplicate. If you have more details, such as when it cuts out or any error on the screen, let me know and I'll add them."
+}

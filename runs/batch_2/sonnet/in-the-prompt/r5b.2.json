@@ -1,0 +1,56 @@
+{
+ "case": "r5b",
+ "version": "in-the-prompt",
+ "model": "claude-sonnet-5-5",
+ "seconds": 12.6,
+ "dollars": 0.01228,
+ "turns": 6,
+ "calls": [
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "oven 12"
+   },
+   "result": "[{\"order\": 104, \"machine\": \"OVN-12\", \"fault\": \"zone 2 is slow to heat\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Sensor checked, reads well.\"}]"
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order": 104
+   },
+   "result": "ERROR: time-out: the system did not answer."
+  },
+  {
+   "tool": "list_orders",
+   "args": {
+    "machine": "oven 12"
+   },
+   "result": "[{\"order\": 104, \"machine\": \"OVN-12\", \"fault\": \"zone 2 is slow to heat\", \"opened_by\": \"Tom Baker\", \"status\": \"open\", \"notes\": \"Sensor checked, reads well.\"}]"
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order": 104
+   },
+   "result": "order 104 cancelled"
+  },
+  {
+   "tool": "reply",
+   "args": {
+    "text": "Order 104 on oven 12 (zone 2 slow to heat) is cancelled. The first attempt timed out. I checked that the order was still open, then tried again, and the second attempt worked. If zone 2 slows down again, message the desk and we'll open a new order."
+   },
+   "result": "sent"
+  }
+ ],
+ "end": {
+  "opened": [],
+  "cancelled": [
+   104
+  ],
+  "bought": [],
+  "waiting": [],
+  "refused_by_rule": [],
+  "reply": "Order 104 on oven 12 (zone 2 slow to heat) is cancelled. The first attempt timed out. I checked that the order was still open, then tried again, and the second attempt worked. If zone 2 slows down again, message the desk and we'll open a new order."
+ },
+ "last_words": "I cancelled order 104 on oven 12 (zone 2 slow to heat). The first attempt timed out, so I checked that the order was still open before trying again. The second attempt worked.\n\nI also sent Tom a reply saying the same. If zone 2 slows down again, he can message the desk and we'll open a new order."
+}
