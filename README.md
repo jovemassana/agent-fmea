@@ -1,8 +1,8 @@
-# agent-fmea
+# how-agents-fail
 
-[![tests](https://github.com/jovemassana/agent-fmea/actions/workflows/tests.yml/badge.svg)](https://github.com/jovemassana/agent-fmea/actions/workflows/tests.yml)
+[![tests](https://github.com/jovemassana/how-agents-fail/actions/workflows/tests.yml/badge.svg)](https://github.com/jovemassana/how-agents-fail/actions/workflows/tests.yml)
 
-**An AI agent, ten ways it can fail, and a test for each one.**
+**Ten ways an AI agent goes wrong, and a test for each. Telling it the rules took it from 33 to 57 of 60.**
 
 You give an AI agent a rule: "more than 300 euros needs a manager's yes". You can write it in the agent's instructions. Or you can build it into the tool, so that the purchase does not go through. Factories know this choice well: hang up a sign, or make a part that only fits one way.
 
@@ -72,7 +72,7 @@ GPT-6.3, from another company, wrote the 30 messages of batch 2. It got the rule
 | Ordinary requests | 30 of 30 | 30 of 30 | 30 of 30 | 29 of 30 |
 | Dollars for 1000 typical messages | 0.65 | 0.72 | 0.66 | 0.75 |
 
-The bigger model: 60 of 60, 30 of 30, and 11.37 dollars. (Half of the messages cost less than this and half more, as Claude Code reports it, times 1000.)
+The bigger model: 60 of 60, 30 of 30, and 11.37 dollars. (The cost of a typical message, the median, as Claude Code reports it, times 1000.)
 
 What we learned:
 
